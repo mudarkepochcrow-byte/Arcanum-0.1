@@ -1,0 +1,83 @@
+ARCANUM – KONVERGENZ | DEMO V27
+=================================
+
+START
+1. Das vollständige ZIP entpacken (nicht direkt aus der ZIP-Vorschau öffnen).
+2. ARCANUM.html in einem aktuellen Desktop-Browser öffnen (Chrome, Edge
+   oder Firefox mit WebGL 2).
+3. Auf „Charakter erschaffen“ klicken, sobald die Startszene geladen ist.
+   Die Demo funktioniert ohne zusätzlichen Download. Modelle und Audio
+   müssen in den mitgelieferten Ordnern bleiben.
+
+NEU IN V27
+507 Modellpakete, 159 Animationsclips, 11 Musikstücke, 36 Skillsounds.
+Die Stadtgröße bleibt wie in V26. Die Außenwelt ist auf rund die Hälfte
+der bisherigen Kartenfläche verdichtet; die fünf Regionen sind erhalten.
+Viele neue Bäume, Blumen, Farne und Grasgruppen beleben die Stadt und
+den Außenbereich. Große Torstatuen (8,5 Meter) und neu geordnete
+Tierbereiche beleben die Stadteingänge und den Handelsring.
+Der Konvergenzturm ist in der gesamten Außenwelt dauerhaft sichtbar.
+Entfernte Objekte gehen stufenlos in den tageszeitabhängigen Nebel über.
+Der Kathedralenvorplatz wurde verbreitert und gepflastert; die beiden
+ehemals davor stehenden Häuser und Händler sind umgezogen.
+Die 58 Innenräume der Stadt sind technisch auf Durchgang geprüft.
+Die Kollisionskarten stammen aus den tatsächlichen Modelloberflächen:
+Eingänge, Innenwände, Möbel, Brunnen, Zäune usw. sind berücksichtigt.
+Lazarett neu eingerichtet, freier Haupteingang und Behandlungsgang.
+Gondel: zu Fuß betreten; nach 2,5 Sekunden im Inneren startet sie von
+selbst. Vor der Abfahrt kann man noch aussteigen; am Ziel selbst
+aussteigen. Der Konvergenzturm bleibt zu Fuß und im Sprint begehbar,
+Reittiere bleiben am/im Turm verboten.
+Reittier: neuer Sitz, gebeugte Knie, Zügel und angepasste Steigbügel.
+Begleiter sind kleiner; Tiere im Gehege und das Reittier im Stall
+haben getrennte, geprüfte Standplätze.
+
+SPIELBEGINN
+Du erwachst im Bett des Bernsteinlichts ohne Job und Erinnerung.
+Elara berichtet, wo man dich gefunden hat und schickt dich zum Wächter.
+Der Wächter erkennt die gefährliche Überladung und erklärt die Kristalle.
+Besuche alle sechs Ältesten. Kehre zu deinem gewählten Ältesten zurück
+und nimm seinen Kristall entgegen. Bring ihn zum Wächter; er erklärt
+den Turm und schaltet das Ritual frei. Gehe selbst zur Gondel, fahre
+hinauf und betrete das Ritualportal über die Absprungplattform.
+Erst nach der Konvergenz werden Job, Startausrüstung und Skills aktiv.
+Nebenquests sind von der Hauptgeschichte getrennt.
+
+STEUERUNG
+WASD / Pfeile: Bewegung | Maus ziehen: Kamera | Mausrad: Zoom
+Shift: Sprint | Leertaste: Springen / Absprung nahe der Ritualplattform
+E: Interaktion / Dialog / Portal (Gondel fährt selbstständig)
+Tab oder Klick: Gegner auswählen | T: Grundangriff
+1–4, Q: Jobfähigkeiten | X: Hinsetzen / Aufstehen
+G: Waffe ziehen / wegstecken | V: RP-Gehen | K: Begleiter streicheln
+M: Reittier rufen | P: Begleiter rufen | H: Heiltrank
+C: Charakter | I: Inventar | J: Questbuch | L: Persönliche Chronik
+Esc: Menü / Einstellungen
+
+SPIELSTAND
+V27 speichert lokal unter ARCANUM_V27. Wenn der Browser Zugriff auf
+V26/V25 hat, kann der alte Fortschritt übernommen werden; dieser
+startet an einem sicheren Punkt beim Lazarett. Wer noch nicht
+konvergiert ist, führt die neue Ältesten-/Kristall-Sequenz erneut aus.
+Unterschiedliche Dateiordner können vom Browser getrennt gespeichert
+werden. V26 bleibt unverändert. Um die neue Bett-Sequenz zu sehen:
+„Charakter erschaffen“ oder im Menü einen neuen Spielstand beginnen.
+
+TESTMODUS
+In Einstellungen „Testmodus aktivieren“: alle sechs Jobs, Sets bis
+Stufe 50, Reise zu Regionen, Asset-Prüfplatz und Tageszeiten.
+Der normale Demo-Fortschritt endet weiterhin bei Stufe 10.
+
+PRÜFUNGEN
+Alle 58 Gebäude in der Hauptstadt sind vom Lazarett aus zu Fuß
+erreichbar (automatisierter Wegtest anhand der Kollisionsgeometrie).
+Der neue Prolog mit echten Dialogzuständen, Kristallübergabe und
+anschließendem Ritual wurde getestet. Die Gondel ist vom unteren
+Aufgang bis in die Kabine und am oberen Ende bis zur Plattform
+durchgehend begehbar; Start und Abfahrt nach 2,5 s geprüft.
+Die 507 Modelldateien, sechs Jobs, Ausrüstung, fünf Dungeon-Eingänge,
+Portale, NPC- und Reittierbewegungen, Himmel und Kamera sind technisch
+geprüft. Die originale Turmdatei ist unverändert. Die visuelle
+Gesamtabnahme einer vollständigen Browserspielpartie steht noch aus.
+Die Modellvarianten, die nicht sinnvoll in die Welt passen, sind
+weiter im Assetkatalog enthalten.

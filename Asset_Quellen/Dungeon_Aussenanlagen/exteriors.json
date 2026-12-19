@@ -1,0 +1,310 @@
+[
+  {
+    "id": "DX01",
+    "name": "Wurzelgewölbe – überwucherte Krypta",
+    "category": "Dungeon-Aussenanlage",
+    "dimensions_m": [
+      27.22601318359375,
+      11.949827522039413,
+      19.024372100830078
+    ],
+    "bounds_gltf": [
+      -13.130569458007812,
+      -0.38095030188560486,
+      -15.024372100830078,
+      14.095443725585938,
+      11.568877220153809,
+      4.0
+    ],
+    "description": "Originale Außenanlage mit integrierbarem Portal an der tatsächlichen Eingangsschwelle.",
+    "collision_shapes": [
+      [
+        0,
+        -9.49,
+        18,
+        7.8
+      ],
+      [
+        -6.075,
+        -1.25,
+        5.85,
+        2.7
+      ],
+      [
+        -8.18,
+        -6.76,
+        2.2,
+        13
+      ],
+      [
+        6.075,
+        -1.25,
+        5.85,
+        2.7
+      ],
+      [
+        8.18,
+        -6.76,
+        2.2,
+        13
+      ]
+    ],
+    "triangles": 40458
+  },
+  {
+    "id": "DX02",
+    "name": "Sporenkatakomben – versunkene Abtei",
+    "category": "Dungeon-Aussenanlage",
+    "dimensions_m": [
+      30.13798427581787,
+      12.267461463809013,
+      20.394999980926514
+    ],
+    "bounds_gltf": [
+      -14.977657318115234,
+      -0.06746165454387665,
+      -15.300000190734863,
+      15.160326957702637,
+      12.199999809265137,
+      5.09499979019165
+    ],
+    "description": "Originale Außenanlage mit integrierbarem Portal an der tatsächlichen Eingangsschwelle.",
+    "collision_shapes": [
+      [
+        0,
+        -10.95,
+        22,
+        9.0
+      ],
+      [
+        -7.3,
+        -1.25,
+        7.4,
+        2.7
+      ],
+      [
+        -10.18,
+        -7.800000000000001,
+        2.2,
+        15
+      ],
+      [
+        -6.300000000000001,
+        2.0,
+        4.5,
+        5.6
+      ],
+      [
+        7.3,
+        -1.25,
+        7.4,
+        2.7
+      ],
+      [
+        10.18,
+        -7.800000000000001,
+        2.2,
+        15
+      ],
+      [
+        6.300000000000001,
+        2.0,
+        4.5,
+        5.6
+      ]
+    ],
+    "triangles": 31640
+  },
+  {
+    "id": "DX03",
+    "name": "Schmelzherz – Basaltschmelzwerk",
+    "category": "Dungeon-Aussenanlage",
+    "dimensions_m": [
+      34.28686714172363,
+      17.982677459716797,
+      24.024999141693115
+    ],
+    "bounds_gltf": [
+      -17.670425415039062,
+      0.0,
+      -19.3799991607666,
+      16.61644172668457,
+      17.982677459716797,
+      4.644999980926514
+    ],
+    "description": "Originale Außenanlage mit integrierbarem Portal an der tatsächlichen Eingangsschwelle.",
+    "collision_shapes": [
+      [
+        0,
+        -13.87,
+        26,
+        11.4
+      ],
+      [
+        -8.475,
+        -1.25,
+        9.05,
+        2.7
+      ],
+      [
+        -12.18,
+        -9.88,
+        2.2,
+        19
+      ],
+      [
+        -6.65,
+        2.0,
+        4.5,
+        5.6
+      ],
+      [
+        8.475,
+        -1.25,
+        9.05,
+        2.7
+      ],
+      [
+        12.18,
+        -9.88,
+        2.2,
+        19
+      ],
+      [
+        6.65,
+        2.0,
+        4.5,
+        5.6
+      ]
+    ],
+    "triangles": 26256
+  },
+  {
+    "id": "DX04",
+    "name": "Gletscherspiegel – Eisheiligtum",
+    "category": "Dungeon-Aussenanlage",
+    "dimensions_m": [
+      38.34065055847168,
+      22.030000306665897,
+      24.616989135742188
+    ],
+    "bounds_gltf": [
+      -19.299116134643555,
+      -0.10000000149011612,
+      -20.616989135742188,
+      19.041534423828125,
+      21.93000030517578,
+      4.0
+    ],
+    "description": "Originale Außenanlage mit integrierbarem Portal an der tatsächlichen Eingangsschwelle.",
+    "collision_shapes": [
+      [
+        0,
+        -13.87,
+        28,
+        11.4
+      ],
+      [
+        -9.1,
+        -1.25,
+        9.8,
+        2.7
+      ],
+      [
+        -13.18,
+        -9.88,
+        2.2,
+        19
+      ],
+      [
+        -6.7,
+        2.0,
+        1.9,
+        2.1
+      ],
+      [
+        9.1,
+        -1.25,
+        9.8,
+        2.7
+      ],
+      [
+        13.18,
+        -9.88,
+        2.2,
+        19
+      ],
+      [
+        6.7,
+        2.0,
+        1.9,
+        2.1
+      ]
+    ],
+    "triangles": 17904
+  },
+  {
+    "id": "DX05",
+    "name": "Kathedrale des Risses – Mineralbasilika",
+    "category": "Dungeon-Aussenanlage",
+    "dimensions_m": [
+      45.308753967285156,
+      36.290000915527344,
+      28.500957489013672
+    ],
+    "bounds_gltf": [
+      -22.766056060791016,
+      0.0,
+      -24.500957489013672,
+      22.54269790649414,
+      36.290000915527344,
+      4.0
+    ],
+    "description": "Originale Außenanlage mit integrierbarem Portal an der tatsächlichen Eingangsschwelle.",
+    "collision_shapes": [
+      [
+        0,
+        -16.79,
+        34,
+        13.799999999999999
+      ],
+      [
+        -10.725,
+        -1.25,
+        12.55,
+        2.7
+      ],
+      [
+        -16.18,
+        -11.96,
+        2.2,
+        23
+      ],
+      [
+        -6.95,
+        2.0,
+        1.9,
+        2.1
+      ],
+      [
+        10.725,
+        -1.25,
+        12.55,
+        2.7
+      ],
+      [
+        16.18,
+        -11.96,
+        2.2,
+        23
+      ],
+      [
+        6.95,
+        2.0,
+        1.9,
+        2.1
+      ]
+    ],
+    "triangles": 34552
+  }
+]

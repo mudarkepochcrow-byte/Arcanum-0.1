@@ -1,0 +1,77 @@
+{
+  "music": [
+    {
+      "id": "Asterion",
+      "bpm": 74,
+      "file": "music/Asterion.ogg",
+      "duration_s": 51.89
+    },
+    {
+      "id": "Schimmerhain",
+      "bpm": 84,
+      "file": "music/Schimmerhain.ogg",
+      "duration_s": 45.71
+    },
+    {
+      "id": "Nebelmoor",
+      "bpm": 69,
+      "file": "music/Nebelmoor.ogg",
+      "duration_s": 55.65
+    },
+    {
+      "id": "Glutbruch",
+      "bpm": 96,
+      "file": "music/Glutbruch.ogg",
+      "duration_s": 40.0
+    },
+    {
+      "id": "Frostkamm",
+      "bpm": 72,
+      "file": "music/Frostkamm.ogg",
+      "duration_s": 53.33
+    },
+    {
+      "id": "Sternenfalloede",
+      "bpm": 92,
+      "file": "music/Sternenfalloede.ogg",
+      "duration_s": 41.74
+    },
+    {
+      "id": "Wurzelgewoelbe",
+      "bpm": 88,
+      "file": "music/Wurzelgewoelbe.ogg",
+      "duration_s": 43.64
+    },
+    {
+      "id": "Sporenkatakomben",
+      "bpm": 94,
+      "file": "music/Sporenkatakomben.ogg",
+      "duration_s": 40.85
+    },
+    {
+      "id": "Schmelzherz",
+      "bpm": 112,
+      "file": "music/Schmelzherz.ogg",
+      "duration_s": 34.29
+    },
+    {
+      "id": "Gletscherspiegel",
+      "bpm": 98,
+      "file": "music/Gletscherspiegel.ogg",
+      "duration_s": 39.18
+    },
+    {
+      "id": "Kathedrale_des_Risses",
+      "bpm": 120,
+      "file": "music/Kathedrale_des_Risses.ogg",
+      "duration_s": 32.0
+    }
+  ],
+  "crossfade_seconds": 3.5,
+  "ambience_crossfade_seconds": 2.0,
+  "music_license": "original compositions; rendered with installed TimGM6mb sample bank; check bank redistribution license before commercial release",
+  "skills": 36,
+  "footsteps": 24,
+  "ambiences": 12,
+  "interactions": 9
+}

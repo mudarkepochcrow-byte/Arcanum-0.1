@@ -1,0 +1,8491 @@
+{
+  "original_objects": 1014,
+  "audited_objects": 1616,
+  "original_enemy_homes": 139,
+  "audited_enemy_homes": 139,
+  "changed": 572,
+  "removed": 8,
+  "changes": [
+    {
+      "id": "NS01",
+      "name": "Wacht des Nordens",
+      "from": [
+        -8.5,
+        -0.01,
+        107
+      ],
+      "to": [
+        -9.0,
+        -0.01,
+        110.2
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS01",
+      "name": "Wacht des Nordens",
+      "from": [
+        8.5,
+        -0.01,
+        107
+      ],
+      "to": [
+        9.0,
+        -0.01,
+        110.2
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS02",
+      "name": "Wacht des Ostens",
+      "from": [
+        107,
+        0.02,
+        8.5
+      ],
+      "to": [
+        110.2,
+        0.0485,
+        9.0
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS02",
+      "name": "Wacht des Ostens",
+      "from": [
+        107,
+        0.02,
+        -8.5
+      ],
+      "to": [
+        110.2,
+        0.0441,
+        -9.0
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS03",
+      "name": "Wacht des Südens",
+      "from": [
+        8.5,
+        0.01,
+        -107
+      ],
+      "to": [
+        9.0,
+        0.04,
+        -110.2
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS03",
+      "name": "Wacht des Südens",
+      "from": [
+        -8.5,
+        0.03,
+        -107
+      ],
+      "to": [
+        -9.0,
+        0.065,
+        -110.2
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS04",
+      "name": "Wacht des Westens",
+      "from": [
+        -107,
+        0.01,
+        -8.5
+      ],
+      "to": [
+        -110.2,
+        0.0356,
+        -9.0
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "NS04",
+      "name": "Wacht des Westens",
+      "from": [
+        -107,
+        0.01,
+        8.5
+      ],
+      "to": [
+        -110.2,
+        0.04,
+        9.0
+      ],
+      "reason": "Monument am Tor, 8.5 m hoch – freie Straßenachse"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        47.55,
+        -0.01,
+        -30
+      ],
+      "to": [
+        47.24,
+        -0.01,
+        -30.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        60.55,
+        -0.01,
+        -30
+      ],
+      "to": [
+        60.24,
+        -0.01,
+        -30.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        73.75,
+        -0.01,
+        -30
+      ],
+      "to": [
+        73.44,
+        -0.01,
+        -30.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -36,
+        -0.01,
+        36.64
+      ],
+      "to": [
+        -36.0,
+        -0.01,
+        36.96
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -35.2,
+        -0.01,
+        52
+      ],
+      "to": [
+        -34.89,
+        -0.01,
+        52.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -13.36,
+        -0.01,
+        50
+      ],
+      "to": [
+        -13.04,
+        -0.01,
+        50.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        24.8,
+        -0.01,
+        52
+      ],
+      "to": [
+        25.11,
+        -0.01,
+        52.0
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        48,
+        -0.01,
+        13.36
+      ],
+      "to": [
+        48.0,
+        -0.01,
+        13.04
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        38,
+        -0.01,
+        17.2
+      ],
+      "to": [
+        38.0,
+        -0.01,
+        16.89
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -36,
+        -0.01,
+        12.64
+      ],
+      "to": [
+        -36.0,
+        -0.01,
+        12.96
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -48,
+        -0.01,
+        -15.21
+      ],
+      "to": [
+        -48.0,
+        -0.01,
+        -14.89
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "ME01",
+      "name": "Hausgenerator",
+      "from": [
+        -48,
+        -0.01,
+        -59.36
+      ],
+      "to": [
+        -48.0,
+        -0.01,
+        -59.04
+      ],
+      "reason": "Hausgenerator mit ausgerichtetem Ausgang"
+    },
+    {
+      "id": "W36",
+      "name": "Kristallformation",
+      "from": [
+        15,
+        2.59,
+        166
+      ],
+      "to": [
+        15.0,
+        3.2803,
+        167.2
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "L05",
+      "name": "Versunkene Ruine",
+      "from": [
+        -127.0,
+        2.46,
+        -147.05
+      ],
+      "to": [
+        -132.9209,
+        1.1012,
+        -152.127
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "L03",
+      "name": "Schrein der Asche",
+      "from": [
+        -137.25,
+        2.17,
+        125.72
+      ],
+      "to": [
+        -137.2514,
+        2.0818,
+        125.7242
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "L06",
+      "name": "Mondsichel-Hain",
+      "from": [
+        16.26,
+        2.06,
+        -185.1
+      ],
+      "to": [
+        13.0078,
+        1.4559,
+        -188.6362
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "L04",
+      "name": "Glutstein-Aussicht",
+      "from": [
+        -195.27,
+        5.96,
+        -11.42
+      ],
+      "to": [
+        -195.2719,
+        5.8072,
+        -11.4183
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "L02",
+      "name": "Verlassener Handelsposten",
+      "from": [
+        -5.68,
+        3.68,
+        194.51
+      ],
+      "to": [
+        -17.6985,
+        3.3813,
+        187.7287
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "KR45",
+      "name": "Sporengrün – Fernlandmarke",
+      "from": [
+        87.49,
+        12.0,
+        263.44
+      ],
+      "to": [
+        87.4867,
+        12.1178,
+        263.4379
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR15",
+      "name": "Saphirblau – Fernlandmarke",
+      "from": [
+        66.94,
+        0.05,
+        -163.96
+      ],
+      "to": [
+        68.1182,
+        0.2332,
+        -168.6149
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR65",
+      "name": "Perlweiß – Fernlandmarke",
+      "from": [
+        80.39,
+        -0.01,
+        -158.4
+      ],
+      "to": [
+        91.1897,
+        0.0915,
+        -158.4027
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR65",
+      "name": "Perlweiß – Fernlandmarke",
+      "from": [
+        260.66,
+        5.63,
+        -63.65
+      ],
+      "to": [
+        274.4563,
+        5.9194,
+        -63.6462
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR65",
+      "name": "Perlweiß – Fernlandmarke",
+      "from": [
+        95.99,
+        9.21,
+        264.63
+      ],
+      "to": [
+        113.9869,
+        3.9391,
+        264.6278
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR65",
+      "name": "Perlweiß – Fernlandmarke",
+      "from": [
+        -18.07,
+        5.03,
+        -277.1
+      ],
+      "to": [
+        -2.4847,
+        4.4007,
+        -286.097
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR34",
+      "name": "Bernstein – Kristallhain",
+      "from": [
+        225.88,
+        4.35,
+        -106.11
+      ],
+      "to": [
+        225.8791,
+        4.7393,
+        -106.1142
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR44",
+      "name": "Sporengrün – Kristallhain",
+      "from": [
+        75.98,
+        9.78,
+        229.75
+      ],
+      "to": [
+        75.9827,
+        9.9531,
+        229.7502
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR14",
+      "name": "Saphirblau – Kristallhain",
+      "from": [
+        -102.26,
+        2.62,
+        -139.54
+      ],
+      "to": [
+        -102.2557,
+        2.7918,
+        -139.5449
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR24",
+      "name": "Violett – Kristallhain",
+      "from": [
+        -217.32,
+        1.59,
+        -4.62
+      ],
+      "to": [
+        -217.3164,
+        1.7389,
+        -4.6182
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR64",
+      "name": "Perlweiß – Kristallhain",
+      "from": [
+        -88.26,
+        1.69,
+        -134.54
+      ],
+      "to": [
+        -84.4678,
+        1.3688,
+        -131.5966
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR64",
+      "name": "Perlweiß – Kristallhain",
+      "from": [
+        -211.46,
+        3.63,
+        -0.7
+      ],
+      "to": [
+        -210.6102,
+        3.9126,
+        0.1529
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR64",
+      "name": "Perlweiß – Kristallhain",
+      "from": [
+        232.97,
+        4.14,
+        -101.35
+      ],
+      "to": [
+        232.9658,
+        5.9001,
+        -101.346
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR64",
+      "name": "Perlweiß – Kristallhain",
+      "from": [
+        85.13,
+        7.28,
+        230.71
+      ],
+      "to": [
+        85.1294,
+        7.4953,
+        230.7077
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR33",
+      "name": "Bernstein – Aderaufschluss",
+      "from": [
+        196.71,
+        8.37,
+        -102.6
+      ],
+      "to": [
+        196.7117,
+        7.7612,
+        -102.6038
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR53",
+      "name": "Rubinrot – Aderaufschluss",
+      "from": [
+        -57.02,
+        8.9,
+        -344.37
+      ],
+      "to": [
+        -57.0177,
+        7.9453,
+        -344.3697
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR23",
+      "name": "Violett – Aderaufschluss",
+      "from": [
+        -235.52,
+        0.27,
+        25.76
+      ],
+      "to": [
+        -235.5157,
+        1.1335,
+        25.7567
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR63",
+      "name": "Perlweiß – Aderaufschluss",
+      "from": [
+        -229.38,
+        1.2,
+        29.97
+      ],
+      "to": [
+        -229.3817,
+        2.4738,
+        29.9734
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR63",
+      "name": "Perlweiß – Aderaufschluss",
+      "from": [
+        32.18,
+        15.11,
+        228.89
+      ],
+      "to": [
+        32.1767,
+        14.9499,
+        228.8884
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR63",
+      "name": "Perlweiß – Aderaufschluss",
+      "from": [
+        -48.9,
+        10.91,
+        -342.61
+      ],
+      "to": [
+        -48.899,
+        10.4974,
+        -342.6148
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR32",
+      "name": "Bernstein – Bodenkristalle",
+      "from": [
+        196.48,
+        6.21,
+        -61.01
+      ],
+      "to": [
+        196.4774,
+        5.9674,
+        -61.0064
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR42",
+      "name": "Sporengrün – Bodenkristalle",
+      "from": [
+        -14.24,
+        7.8,
+        249.21
+      ],
+      "to": [
+        -14.2377,
+        7.9204,
+        249.2096
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR16",
+      "name": "Saphirblau – Gefasstes Fragment",
+      "from": [
+        177.65,
+        3.84,
+        -29.25
+      ],
+      "to": [
+        177.6481,
+        3.7534,
+        -29.2497
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR26",
+      "name": "Violett – Gefasstes Fragment",
+      "from": [
+        -175.17,
+        2.02,
+        73.53
+      ],
+      "to": [
+        -175.1651,
+        1.41,
+        73.5284
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR46",
+      "name": "Sporengrün – Gefasstes Fragment",
+      "from": [
+        46.39,
+        9.77,
+        296.82
+      ],
+      "to": [
+        46.8093,
+        11.3733,
+        299.1824
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR62",
+      "name": "Perlweiß – Bodenkristalle",
+      "from": [
+        203.33,
+        5.71,
+        -55.56
+      ],
+      "to": [
+        203.3329,
+        5.6183,
+        -55.5633
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR62",
+      "name": "Perlweiß – Bodenkristalle",
+      "from": [
+        -4.31,
+        10.65,
+        251.46
+      ],
+      "to": [
+        -4.3062,
+        10.8118,
+        251.46
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR66",
+      "name": "Perlweiß – Gefasstes Fragment",
+      "from": [
+        -167.2,
+        3.24,
+        80.27
+      ],
+      "to": [
+        -167.1966,
+        2.3852,
+        80.2737
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR66",
+      "name": "Perlweiß – Gefasstes Fragment",
+      "from": [
+        54.99,
+        6.84,
+        298.46
+      ],
+      "to": [
+        54.9901,
+        11.3733,
+        298.4562
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR66",
+      "name": "Perlweiß – Gefasstes Fragment",
+      "from": [
+        -85.83,
+        3.44,
+        -254.71
+      ],
+      "to": [
+        -85.8288,
+        3.5971,
+        -254.7091
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR51",
+      "name": "Rubinrot – Splitter",
+      "from": [
+        -118.11,
+        4.49,
+        -296.02
+      ],
+      "to": [
+        -118.1111,
+        5.0377,
+        -296.0222
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR41",
+      "name": "Sporengrün – Splitter",
+      "from": [
+        -2.1,
+        15.11,
+        275.41
+      ],
+      "to": [
+        -2.0985,
+        12.1525,
+        275.4057
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR31",
+      "name": "Bernstein – Splitter",
+      "from": [
+        216.15,
+        5.07,
+        -25.88
+      ],
+      "to": [
+        216.1549,
+        5.2737,
+        -25.8799
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR21",
+      "name": "Violett – Splitter",
+      "from": [
+        -204.39,
+        1.07,
+        82.59
+      ],
+      "to": [
+        -204.3942,
+        1.3271,
+        82.5935
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR61",
+      "name": "Perlweiß – Splitter",
+      "from": [
+        93.55,
+        0.57,
+        134.52
+      ],
+      "to": [
+        82.2516,
+        0.6011,
+        131.3204
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR61",
+      "name": "Perlweiß – Splitter",
+      "from": [
+        -197.07,
+        0.02,
+        88.08
+      ],
+      "to": [
+        -201.6942,
+        0.8019,
+        84.3935
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR61",
+      "name": "Perlweiß – Splitter",
+      "from": [
+        222.28,
+        6.94,
+        -21.47
+      ],
+      "to": [
+        218.8549,
+        5.9792,
+        -24.0799
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "KR61",
+      "name": "Perlweiß – Splitter",
+      "from": [
+        -110.15,
+        6.7,
+        -294.73
+      ],
+      "to": [
+        -115.4111,
+        5.7135,
+        -294.2222
+      ],
+      "reason": "Passender Freiraum: Kristallformation"
+    },
+    {
+      "id": "W08",
+      "name": "Schmiedestation",
+      "from": [
+        74.55,
+        -0.01,
+        -32.14
+      ],
+      "to": [
+        74.5538,
+        -0.01,
+        -32.7409
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W41",
+      "name": "Mauerrest – Überwachsen",
+      "from": [
+        -158,
+        2.34,
+        50
+      ],
+      "to": [
+        -159.2728,
+        2.3803,
+        51.2728
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "ME05",
+      "name": "Doppelte Werkstattstation",
+      "from": [
+        4.21,
+        -0.01,
+        80
+      ],
+      "to": [
+        5.3904,
+        -0.01,
+        87.7101
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W30",
+      "name": "Wachtfeuer des Glutpasses",
+      "from": [
+        206.78,
+        5.61,
+        -39.73
+      ],
+      "to": [
+        207.6249,
+        5.6032,
+        -38.885
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W33",
+      "name": "Obsidianaltar",
+      "from": [
+        135.91,
+        3.99,
+        -133.21
+      ],
+      "to": [
+        128.6953,
+        3.9864,
+        -140.4201
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "DK35",
+      "name": "Säulenbruchstück",
+      "from": [
+        -164.69,
+        2.34,
+        59.89
+      ],
+      "to": [
+        -164.689,
+        2.0835,
+        59.8869
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W38",
+      "name": "Glutader im Boden",
+      "from": [
+        214.07,
+        5.54,
+        -33.97
+      ],
+      "to": [
+        214.0659,
+        5.6211,
+        -33.3662
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W34",
+      "name": "Flusskiesel und Trittstein",
+      "from": [
+        -192.47,
+        1.19,
+        66.94
+      ],
+      "to": [
+        -195.4664,
+        1.3082,
+        66.9448
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "DK36",
+      "name": "Alter Grenzstein",
+      "from": [
+        -194.41,
+        1.17,
+        68.66
+      ],
+      "to": [
+        -195.606,
+        1.2962,
+        70.741
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "W04",
+      "name": "Energiebrazier",
+      "from": [
+        -46.4,
+        -0.01,
+        15.2
+      ],
+      "to": [
+        -46.8196,
+        -0.01,
+        14.7745
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C01",
+      "name": "Konvergenzmineral · Saphir",
+      "from": [
+        166.61,
+        2.13,
+        33.77
+      ],
+      "to": [
+        166.6113,
+        2.2177,
+        33.7738
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C02",
+      "name": "Konvergenzmineral · Violett",
+      "from": [
+        54.06,
+        1.46,
+        161.18
+      ],
+      "to": [
+        54.0567,
+        1.5525,
+        161.1765
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C03",
+      "name": "Konvergenzmineral · Bernstein",
+      "from": [
+        -112.55,
+        1.23,
+        127.4
+      ],
+      "to": [
+        -112.5546,
+        1.3171,
+        127.4027
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C04",
+      "name": "Konvergenzmineral · Grün",
+      "from": [
+        -166.61,
+        3.31,
+        -33.77
+      ],
+      "to": [
+        -166.6113,
+        3.4001,
+        -33.7738
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C05",
+      "name": "Konvergenzmineral · Rubin",
+      "from": [
+        -54.06,
+        3.66,
+        -161.18
+      ],
+      "to": [
+        -54.0567,
+        3.7461,
+        -161.1765
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "Z_C06",
+      "name": "Konvergenzmineral · Perlweiß",
+      "from": [
+        112.55,
+        1.74,
+        -127.4
+      ],
+      "to": [
+        112.5546,
+        4.0764,
+        -127.4027
+      ],
+      "reason": "Passender Freiraum: Gebäudeumfeld / thematischer Standort"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -177.79,
+        4.31,
+        -24.71
+      ],
+      "to": [
+        -177.7924,
+        4.4073,
+        -24.7141
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        146.54,
+        3.07,
+        16.49
+      ],
+      "to": [
+        146.54,
+        3.1678,
+        16.49
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -153.57,
+        2.38,
+        -55.89
+      ],
+      "to": [
+        -163.6444,
+        3.4822,
+        -57.4856
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        62.16,
+        0.4,
+        -172.86
+      ],
+      "to": [
+        59.0493,
+        2.0147,
+        -184.456
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -123.11,
+        1.02,
+        98.29
+      ],
+      "to": [
+        -119.7432,
+        1.1077,
+        94.0681
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        147.96,
+        1.3,
+        -69.9
+      ],
+      "to": [
+        155.5357,
+        1.9061,
+        -75.7964
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -152.47,
+        1.8,
+        -35.35
+      ],
+      "to": [
+        -148.27,
+        1.4338,
+        -35.35
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -173.22,
+        4.33,
+        -48.84
+      ],
+      "to": [
+        -173.2249,
+        4.4542,
+        -48.8351
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        92.87,
+        0.58,
+        135.09
+      ],
+      "to": [
+        99.3719,
+        0.6918,
+        142.1529
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        99.07,
+        0.61,
+        -123.18
+      ],
+      "to": [
+        96.07,
+        0.464,
+        -117.9838
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        115.03,
+        0.27,
+        92.24
+      ],
+      "to": [
+        115.03,
+        0.3678,
+        92.24
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -142.64,
+        0.75,
+        -1.44
+      ],
+      "to": [
+        -144.9967,
+        0.7066,
+        -10.7462
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        160.56,
+        1.47,
+        90.74
+      ],
+      "to": [
+        160.5593,
+        1.7163,
+        90.7367
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -173.41,
+        4.85,
+        -64.68
+      ],
+      "to": [
+        -175.205,
+        4.8954,
+        -64.6781
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -90.01,
+        1.2,
+        127.21
+      ],
+      "to": [
+        -89.5932,
+        1.0621,
+        124.8465
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -156.2,
+        3.11,
+        -80.46
+      ],
+      "to": [
+        -156.1984,
+        3.3796,
+        -80.4562
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -174.46,
+        3.68,
+        -19.41
+      ],
+      "to": [
+        -172.1171,
+        3.3947,
+        -13.2374
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        41.55,
+        0.69,
+        -146.62
+      ],
+      "to": [
+        41.55,
+        0.7894,
+        -146.62
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -62.71,
+        1.68,
+        129.77
+      ],
+      "to": [
+        -62.71,
+        1.7815,
+        129.77
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        86.11,
+        0.61,
+        153.48
+      ],
+      "to": [
+        86.1126,
+        0.7016,
+        153.4805
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        113.84,
+        0.3,
+        -94.57
+      ],
+      "to": [
+        113.84,
+        1.2846,
+        -94.57
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        36.73,
+        0.4,
+        -130.51
+      ],
+      "to": [
+        36.73,
+        0.4991,
+        -130.51
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -112.67,
+        0.37,
+        106.16
+      ],
+      "to": [
+        -112.2457,
+        0.4469,
+        105.7357
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        43.41,
+        0.22,
+        130.24
+      ],
+      "to": [
+        43.41,
+        0.3193,
+        130.24
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -179.27,
+        4.93,
+        -39.77
+      ],
+      "to": [
+        -180.1174,
+        5.0837,
+        -38.9212
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        -140.29,
+        1.72,
+        21.28
+      ],
+      "to": [
+        -140.29,
+        1.8185,
+        21.28
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        -45.17,
+        2.84,
+        -157.56
+      ],
+      "to": [
+        -49.37,
+        3.7311,
+        -164.8346
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        123.58,
+        0.5,
+        -71.49
+      ],
+      "to": [
+        116.38,
+        0.3159,
+        -71.49
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        109.81,
+        0.05,
+        -55.12
+      ],
+      "to": [
+        109.81,
+        0.1492,
+        -55.12
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        -174.5,
+        2.09,
+        62.76
+      ],
+      "to": [
+        -174.5048,
+        1.4417,
+        62.7579
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        177.57,
+        2.37,
+        -2.12
+      ],
+      "to": [
+        177.5716,
+        2.5178,
+        -2.1174
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        151.66,
+        3.07,
+        -98.13
+      ],
+      "to": [
+        153.5,
+        4.087,
+        -96.5867
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        177.22,
+        1.86,
+        8.3
+      ],
+      "to": [
+        177.2155,
+        2.0253,
+        8.3042
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        -59.72,
+        0.79,
+        -128.87
+      ],
+      "to": [
+        -59.72,
+        0.8894,
+        -128.87
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        -73.41,
+        5.71,
+        163.66
+      ],
+      "to": [
+        -73.4094,
+        5.5853,
+        163.6619
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        141.01,
+        1.24,
+        -75.49
+      ],
+      "to": [
+        136.7674,
+        1.1559,
+        -71.2474
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        160.77,
+        2.39,
+        36.13
+      ],
+      "to": [
+        167.172,
+        2.1366,
+        40.5859
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        8.6,
+        3.63,
+        -157.87
+      ],
+      "to": [
+        10.2073,
+        3.4285,
+        -153.9897
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        58.8,
+        0.95,
+        169.68
+      ],
+      "to": [
+        58.7986,
+        1.0925,
+        169.6824
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -152.05,
+        2.8,
+        108.16
+      ],
+      "to": [
+        -149.7053,
+        2.7246,
+        114.3318
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        113.15,
+        0.34,
+        139.61
+      ],
+      "to": [
+        113.1486,
+        0.4188,
+        139.6117
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -19.28,
+        3.34,
+        177.71
+      ],
+      "to": [
+        -19.2805,
+        3.4457,
+        177.7133
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -18.69,
+        2.39,
+        -140.74
+      ],
+      "to": [
+        -18.69,
+        2.481,
+        -140.74
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        72.83,
+        0.36,
+        120.38
+      ],
+      "to": [
+        72.83,
+        0.4501,
+        120.38
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -161.57,
+        2.96,
+        85.31
+      ],
+      "to": [
+        -161.5679,
+        2.5669,
+        85.3103
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        61.5,
+        1.3,
+        150.01
+      ],
+      "to": [
+        58.376,
+        1.4641,
+        143.523
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -77.36,
+        5.63,
+        159.98
+      ],
+      "to": [
+        -77.3646,
+        5.2965,
+        155.7789
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        129.74,
+        1.17,
+        63.88
+      ],
+      "to": [
+        129.74,
+        1.2629,
+        63.88
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        81.42,
+        -0.01,
+        -129.65
+      ],
+      "to": [
+        81.42,
+        0.0846,
+        -129.65
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        36.9,
+        2.92,
+        -180.68
+      ],
+      "to": [
+        36.899,
+        3.035,
+        -180.6838
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -47.79,
+        0.74,
+        -127.06
+      ],
+      "to": [
+        -47.79,
+        0.8384,
+        -127.06
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -114.12,
+        0.92,
+        44.27
+      ],
+      "to": [
+        -114.12,
+        1.0922,
+        44.27
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -136.43,
+        4.4,
+        -121.94
+      ],
+      "to": [
+        -136.4258,
+        4.2284,
+        -121.9381
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -238.59,
+        4.9,
+        89.05
+      ],
+      "to": [
+        -238.5934,
+        4.0662,
+        89.0483
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -240.48,
+        0.91,
+        33.71
+      ],
+      "to": [
+        -240.4827,
+        2.5955,
+        33.71
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -247.75,
+        1.45,
+        69.54
+      ],
+      "to": [
+        -247.7491,
+        2.7708,
+        69.5442
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -180.24,
+        1.63,
+        132.38
+      ],
+      "to": [
+        -180.2353,
+        1.7464,
+        132.3771
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -87.9,
+        -0.01,
+        55.25
+      ],
+      "to": [
+        -89.1,
+        0.0453,
+        55.25
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V01",
+      "name": "Konvergenzeiche",
+      "from": [
+        -19.5,
+        -0.01,
+        37.65
+      ],
+      "to": [
+        -19.5,
+        0.0453,
+        36.45
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        195.25,
+        8.42,
+        -75.93
+      ],
+      "to": [
+        195.255,
+        8.1705,
+        -75.9263
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        75.68,
+        0.08,
+        -172.8
+      ],
+      "to": [
+        83.4752,
+        0.3535,
+        -175.9266
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        146.4,
+        2.92,
+        25.02
+      ],
+      "to": [
+        146.4,
+        2.9912,
+        26.22
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -176.59,
+        4.71,
+        -45.29
+      ],
+      "to": [
+        -184.6483,
+        5.422,
+        -47.6603
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -122.23,
+        0.2,
+        -65.55
+      ],
+      "to": [
+        -122.23,
+        0.3025,
+        -65.55
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -144.91,
+        2.28,
+        101.15
+      ],
+      "to": [
+        -142.5143,
+        2.3961,
+        101.1549
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -82.52,
+        0.75,
+        -125.54
+      ],
+      "to": [
+        -82.52,
+        0.8115,
+        -124.94
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -54.6,
+        0.55,
+        119.43
+      ],
+      "to": [
+        -54.6,
+        0.649,
+        119.43
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -134.58,
+        1.17,
+        -87.2
+      ],
+      "to": [
+        -130.6997,
+        0.9718,
+        -85.5927
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        7.82,
+        1.45,
+        -134.02
+      ],
+      "to": [
+        8.42,
+        1.5291,
+        -134.02
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        42.15,
+        1.75,
+        181.24
+      ],
+      "to": [
+        42.1544,
+        1.9096,
+        181.2399
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        125.36,
+        0.79,
+        5.53
+      ],
+      "to": [
+        125.7768,
+        0.9761,
+        7.8935
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        75.55,
+        -0.01,
+        -166.13
+      ],
+      "to": [
+        76.7305,
+        0.0907,
+        -155.3994
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        126.68,
+        0.53,
+        -32.94
+      ],
+      "to": [
+        126.68,
+        0.6349,
+        -32.94
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        44.37,
+        0.06,
+        -116.54
+      ],
+      "to": [
+        44.37,
+        0.1582,
+        -116.54
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -52.62,
+        3.96,
+        -166.79
+      ],
+      "to": [
+        -57.3555,
+        4.308,
+        -166.0049
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        59.78,
+        0.88,
+        -177.23
+      ],
+      "to": [
+        50.1846,
+        1.7215,
+        -177.2251
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -150.77,
+        3.92,
+        -102.71
+      ],
+      "to": [
+        -150.7725,
+        3.7636,
+        -102.7142
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -206.22,
+        1.2,
+        84.34
+      ],
+      "to": [
+        -206.2232,
+        1.3038,
+        85.5435
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -218.74,
+        2.64,
+        74.79
+      ],
+      "to": [
+        -218.7427,
+        2.7632,
+        74.7933
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -138.38,
+        1.98,
+        -134.23
+      ],
+      "to": [
+        -138.3815,
+        2.0669,
+        -134.2341
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        163.57,
+        1.63,
+        -69.41
+      ],
+      "to": [
+        163.5697,
+        1.8231,
+        -69.4144
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -226.69,
+        2.69,
+        -29.68
+      ],
+      "to": [
+        -228.4892,
+        2.7127,
+        -29.6752
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -196.89,
+        0.57,
+        79.26
+      ],
+      "to": [
+        -196.8881,
+        1.1473,
+        79.2627
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V04",
+      "name": "Bernsteinesche",
+      "from": [
+        16.25,
+        -0.01,
+        92.45
+      ],
+      "to": [
+        15.8257,
+        0.0446,
+        92.0257
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -201.48,
+        1.84,
+        59.75
+      ],
+      "to": [
+        -201.4797,
+        2.0385,
+        59.7485
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -234.33,
+        -0.01,
+        21.98
+      ],
+      "to": [
+        -234.3349,
+        0.4873,
+        20.7839
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -224.75,
+        2.5,
+        35.97
+      ],
+      "to": [
+        -224.7547,
+        2.7401,
+        35.9683
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -216.16,
+        1.73,
+        -7.39
+      ],
+      "to": [
+        -216.9564,
+        1.646,
+        -10.9014
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -205.25,
+        2.05,
+        69.95
+      ],
+      "to": [
+        -205.2531,
+        2.2553,
+        69.9495
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -205.98,
+        0.46,
+        95.39
+      ],
+      "to": [
+        -205.9825,
+        0.6849,
+        95.3868
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -213.79,
+        2.35,
+        73.18
+      ],
+      "to": [
+        -211.3935,
+        2.6195,
+        73.1834
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        12.81,
+        14.86,
+        250.34
+      ],
+      "to": [
+        12.8086,
+        14.5141,
+        250.3393
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        156.07,
+        1.34,
+        -67.61
+      ],
+      "to": [
+        157.3428,
+        1.4155,
+        -66.3342
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        24.15,
+        2.44,
+        -155.52
+      ],
+      "to": [
+        24.152,
+        2.4334,
+        -154.919
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -105.56,
+        3.66,
+        -236.41
+      ],
+      "to": [
+        -105.5569,
+        3.8226,
+        -236.4061
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -163.63,
+        3.42,
+        -250.26
+      ],
+      "to": [
+        -163.6309,
+        3.5969,
+        -250.2552
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        48.9,
+        14.56,
+        264.3
+      ],
+      "to": [
+        48.8984,
+        11.4808,
+        264.3005
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -114.18,
+        3.77,
+        -363.05
+      ],
+      "to": [
+        -114.1753,
+        7.0676,
+        -363.0488
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        58.14,
+        11.09,
+        278.39
+      ],
+      "to": [
+        58.1371,
+        11.5253,
+        278.3879
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -19.04,
+        10.18,
+        258.91
+      ],
+      "to": [
+        -19.0356,
+        9.8107,
+        258.9128
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -170.97,
+        2.34,
+        43.45
+      ],
+      "to": [
+        -170.9684,
+        2.1207,
+        43.4516
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        54.81,
+        19.95,
+        249.46
+      ],
+      "to": [
+        54.8127,
+        18.7575,
+        249.4637
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "V02",
+      "name": "Silberweide",
+      "from": [
+        -66.9,
+        -0.01,
+        -40.95
+      ],
+      "to": [
+        -66.9,
+        0.0453,
+        -40.35
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_01",
+      "name": "Sporkronenbaum",
+      "from": [
+        -225.21,
+        1.89,
+        30.26
+      ],
+      "to": [
+        -225.2141,
+        2.4732,
+        29.6621
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        33.11,
+        11.37,
+        272.74
+      ],
+      "to": [
+        34.3853,
+        11.417,
+        271.4656
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -118.08,
+        5.14,
+        -306.73
+      ],
+      "to": [
+        -118.085,
+        6.6788,
+        -306.7346
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        109.28,
+        3.98,
+        215.71
+      ],
+      "to": [
+        109.2825,
+        4.1699,
+        215.7124
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        54.72,
+        6.78,
+        298.98
+      ],
+      "to": [
+        52.4634,
+        11.4169,
+        299.8008
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -116.46,
+        6.5,
+        -344.45
+      ],
+      "to": [
+        -116.4558,
+        7.064,
+        -344.4492
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -1.88,
+        3.57,
+        307.39
+      ],
+      "to": [
+        -1.8843,
+        7.7903,
+        307.3918
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -44.49,
+        11.87,
+        -339.3
+      ],
+      "to": [
+        -44.4948,
+        11.6919,
+        -339.3042
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        49.4,
+        11.34,
+        275.23
+      ],
+      "to": [
+        51.7968,
+        11.4153,
+        275.2332
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        97.08,
+        6.11,
+        212.85
+      ],
+      "to": [
+        97.0824,
+        6.1278,
+        209.8482
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -260.8,
+        1.72,
+        25.37
+      ],
+      "to": [
+        -260.8019,
+        1.8182,
+        25.3737
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        57.88,
+        1.19,
+        137.28
+      ],
+      "to": [
+        57.883,
+        1.183,
+        136.078
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        52.35,
+        19.72,
+        253.61
+      ],
+      "to": [
+        51.9284,
+        15.8581,
+        254.0331
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        48.16,
+        11.41,
+        271.9
+      ],
+      "to": [
+        49.4313,
+        11.5048,
+        270.6238
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -121.01,
+        4.86,
+        -312.41
+      ],
+      "to": [
+        -121.0081,
+        6.9856,
+        -312.4056
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        65.23,
+        12.46,
+        230.37
+      ],
+      "to": [
+        65.2264,
+        12.618,
+        230.3656
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        182.58,
+        6.12,
+        -73.86
+      ],
+      "to": [
+        184.3845,
+        6.62,
+        -73.8636
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        190.08,
+        5.06,
+        -130.7
+      ],
+      "to": [
+        190.0848,
+        4.037,
+        -130.7009
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -7.55,
+        13.91,
+        261.24
+      ],
+      "to": [
+        -7.5529,
+        13.7151,
+        261.2407
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        38.76,
+        18.26,
+        234.32
+      ],
+      "to": [
+        38.7569,
+        18.0024,
+        234.3198
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -30.38,
+        5.57,
+        221.46
+      ],
+      "to": [
+        -30.3759,
+        5.6564,
+        221.4563
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -124.59,
+        4.3,
+        -287.93
+      ],
+      "to": [
+        -124.5914,
+        4.5244,
+        -287.9252
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -89.75,
+        5.64,
+        -271.47
+      ],
+      "to": [
+        -89.7517,
+        5.7696,
+        -271.4715
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -227.89,
+        0.36,
+        18.02
+      ],
+      "to": [
+        -227.8909,
+        0.8001,
+        18.0246
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        -63.86,
+        4.15,
+        241.67
+      ],
+      "to": [
+        -63.8589,
+        4.2969,
+        241.6703
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        11.47,
+        15.05,
+        269.64
+      ],
+      "to": [
+        11.471,
+        11.409,
+        269.6351
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        54.02,
+        10.12,
+        289.21
+      ],
+      "to": [
+        54.0223,
+        11.409,
+        289.2069
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -38.95,
+        4.4,
+        267.52
+      ],
+      "to": [
+        -38.9507,
+        4.6221,
+        267.5169
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        86.71,
+        7.34,
+        235.71
+      ],
+      "to": [
+        86.7114,
+        7.6521,
+        235.711
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        45.35,
+        15.54,
+        262.91
+      ],
+      "to": [
+        43.5451,
+        11.7388,
+        262.9118
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        61.23,
+        12.52,
+        272.93
+      ],
+      "to": [
+        61.2336,
+        11.7801,
+        272.9306
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        56.24,
+        8.43,
+        291.92
+      ],
+      "to": [
+        56.2421,
+        11.4033,
+        293.1179
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        63.28,
+        9.17,
+        283.63
+      ],
+      "to": [
+        63.2846,
+        11.2786,
+        283.6288
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        -22.39,
+        6.98,
+        300.15
+      ],
+      "to": [
+        -22.3888,
+        7.0654,
+        300.1476
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        42.05,
+        10.35,
+        297.89
+      ],
+      "to": [
+        42.8508,
+        11.409,
+        301.4007
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -5.38,
+        8.2,
+        -313.93
+      ],
+      "to": [
+        -4.7771,
+        8.0394,
+        -313.9341
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -89.5,
+        6.12,
+        -357.28
+      ],
+      "to": [
+        -93.7438,
+        7.0537,
+        -361.5198
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -234.51,
+        2.44,
+        38.35
+      ],
+      "to": [
+        -234.5094,
+        2.7382,
+        38.3549
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -89.41,
+        13.49,
+        -294.46
+      ],
+      "to": [
+        -89.406,
+        10.474,
+        -294.4554
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        255.83,
+        6.25,
+        -64.3
+      ],
+      "to": [
+        259.9541,
+        6.3969,
+        -57.6768
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -6.99,
+        5.02,
+        -333.28
+      ],
+      "to": [
+        -6.9927,
+        5.1117,
+        -333.2841
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -93.39,
+        13.61,
+        -301.57
+      ],
+      "to": [
+        -93.3917,
+        7.6388,
+        -301.5685
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -46.7,
+        12.24,
+        -332.2
+      ],
+      "to": [
+        -46.7013,
+        12.0233,
+        -332.1962
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -77.58,
+        13.99,
+        -295.34
+      ],
+      "to": [
+        -77.5825,
+        12.6632,
+        -295.3384
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -40.55,
+        8.58,
+        -288.0
+      ],
+      "to": [
+        -43.554,
+        8.7691,
+        -288.0006
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -88.19,
+        9.21,
+        -284.44
+      ],
+      "to": [
+        -88.1901,
+        9.4061,
+        -284.4437
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -62.8,
+        11.92,
+        -324.64
+      ],
+      "to": [
+        -62.8025,
+        7.7154,
+        -324.6423
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        -173.37,
+        1.54,
+        127.15
+      ],
+      "to": [
+        -173.3651,
+        1.723,
+        127.1495
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        243.08,
+        7.55,
+        -26.63
+      ],
+      "to": [
+        243.0801,
+        7.7026,
+        -26.6321
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        45.15,
+        5.36,
+        309.59
+      ],
+      "to": [
+        45.1497,
+        11.4058,
+        309.5874
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        -28.0,
+        6.37,
+        240.43
+      ],
+      "to": [
+        -28.0015,
+        6.479,
+        240.4333
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -12.14,
+        4.02,
+        -347.83
+      ],
+      "to": [
+        -12.1423,
+        4.2441,
+        -347.8266
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_01",
+      "name": "Frostkiefer",
+      "from": [
+        63.74,
+        9.9,
+        281.29
+      ],
+      "to": [
+        64.1551,
+        11.4021,
+        278.9272
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        186.42,
+        3.09,
+        -35.78
+      ],
+      "to": [
+        186.424,
+        3.9628,
+        -35.7815
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        166.17,
+        4.02,
+        -137.11
+      ],
+      "to": [
+        172.1634,
+        4.0515,
+        -145.3664
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        233.72,
+        8.54,
+        -42.87
+      ],
+      "to": [
+        233.7237,
+        6.9649,
+        -42.8715
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        208.78,
+        1.94,
+        -15.79
+      ],
+      "to": [
+        208.7778,
+        2.1166,
+        -15.795
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        -196.07,
+        4.29,
+        21.5
+      ],
+      "to": [
+        -196.0728,
+        4.4035,
+        21.4976
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        230.96,
+        6.06,
+        -88.77
+      ],
+      "to": [
+        230.9617,
+        6.3095,
+        -88.7667
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        236.54,
+        0.53,
+        -131.41
+      ],
+      "to": [
+        236.5372,
+        0.7636,
+        -131.4118
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        200.73,
+        0.58,
+        -5.74
+      ],
+      "to": [
+        200.7322,
+        0.7276,
+        -5.7426
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -74.98,
+        8.54,
+        -322.67
+      ],
+      "to": [
+        -74.9802,
+        7.0451,
+        -322.6721
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -63.11,
+        12.14,
+        -322.59
+      ],
+      "to": [
+        -64.378,
+        7.4944,
+        -321.3176
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_01",
+      "name": "Sternenaderbaum",
+      "from": [
+        -158.84,
+        3.85,
+        -252.38
+      ],
+      "to": [
+        -158.8428,
+        4.0557,
+        -252.3756
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        217.44,
+        6.02,
+        -82.0
+      ],
+      "to": [
+        217.4353,
+        6.3026,
+        -81.995
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        -8.43,
+        14.1,
+        274.8
+      ],
+      "to": [
+        -8.4258,
+        13.6269,
+        274.7964
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        212.56,
+        6.08,
+        -90.73
+      ],
+      "to": [
+        212.5604,
+        6.4225,
+        -90.7312
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        211.96,
+        5.54,
+        -31.94
+      ],
+      "to": [
+        211.9632,
+        5.654,
+        -31.9437
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        193.31,
+        8.85,
+        -94.76
+      ],
+      "to": [
+        193.3105,
+        8.6039,
+        -94.7588
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -237.14,
+        3.81,
+        78.15
+      ],
+      "to": [
+        -237.1379,
+        2.7265,
+        78.1463
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -185.53,
+        1.33,
+        49.93
+      ],
+      "to": [
+        -185.5343,
+        1.2224,
+        49.9256
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -130.49,
+        2.81,
+        -117.8
+      ],
+      "to": [
+        -130.4854,
+        3.0211,
+        -117.8005
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_05",
+      "name": "Konvergenz-Fels",
+      "from": [
+        -49.08,
+        9.63,
+        -306.87
+      ],
+      "to": [
+        -49.0807,
+        9.9159,
+        -306.8716
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_05",
+      "name": "Konvergenz-Fels",
+      "from": [
+        -38.65,
+        9.07,
+        -281.95
+      ],
+      "to": [
+        -40.9013,
+        9.1778,
+        -281.1324
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        -47.4,
+        4.63,
+        287.61
+      ],
+      "to": [
+        -47.4023,
+        4.8475,
+        287.613
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        252.77,
+        4.66,
+        -90.85
+      ],
+      "to": [
+        254.5654,
+        6.298,
+        -90.8479
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -52.16,
+        4.01,
+        215.69
+      ],
+      "to": [
+        -52.1629,
+        4.1985,
+        215.6902
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -164.44,
+        3.47,
+        88.6
+      ],
+      "to": [
+        -164.0264,
+        2.9317,
+        90.9617
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_05",
+      "name": "Konvergenz-Fels",
+      "from": [
+        -45.72,
+        8.71,
+        -290.35
+      ],
+      "to": [
+        -46.9249,
+        9.0371,
+        -290.3496
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        38.04,
+        8.26,
+        303.01
+      ],
+      "to": [
+        38.0392,
+        11.5742,
+        303.0054
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        256.15,
+        6.24,
+        -60.96
+      ],
+      "to": [
+        257.7611,
+        6.2969,
+        -57.0843
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        259.69,
+        5.85,
+        -59.66
+      ],
+      "to": [
+        262.6906,
+        6.2969,
+        -59.6614
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        184.84,
+        6.38,
+        -105.54
+      ],
+      "to": [
+        184.8363,
+        4.1701,
+        -105.537
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        256.71,
+        6.1,
+        -52.47
+      ],
+      "to": [
+        256.709,
+        6.2969,
+        -52.4675
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        218.21,
+        6.4,
+        -45.53
+      ],
+      "to": [
+        218.2077,
+        5.8472,
+        -45.5277
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        219.08,
+        5.47,
+        -90.83
+      ],
+      "to": [
+        219.0815,
+        6.1838,
+        -90.8251
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        236.18,
+        7.08,
+        -50.26
+      ],
+      "to": [
+        236.1799,
+        6.2989,
+        -50.2632
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        248.22,
+        6.6,
+        -46.15
+      ],
+      "to": [
+        248.2182,
+        6.327,
+        -46.1458
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        221.87,
+        5.22,
+        -96.02
+      ],
+      "to": [
+        221.8674,
+        6.1006,
+        -96.0241
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        220.14,
+        5.21,
+        -102.35
+      ],
+      "to": [
+        220.1392,
+        5.5512,
+        -101.7467
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        204.27,
+        7.58,
+        -97.07
+      ],
+      "to": [
+        206.1114,
+        7.2511,
+        -95.5305
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        226.6,
+        8.52,
+        -28.53
+      ],
+      "to": [
+        226.5999,
+        7.8817,
+        -28.53
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -3.03,
+        7.84,
+        241.13
+      ],
+      "to": [
+        -3.0251,
+        8.2498,
+        241.1269
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_05",
+      "name": "Versunkener Fels",
+      "from": [
+        -195.63,
+        5.46,
+        0.29
+      ],
+      "to": [
+        -195.6303,
+        5.5856,
+        0.2907
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        230.0,
+        3.39,
+        27.46
+      ],
+      "to": [
+        230.0029,
+        3.6134,
+        27.4645
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        195.96,
+        5.74,
+        -131.04
+      ],
+      "to": [
+        195.9621,
+        4.6549,
+        -131.039
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -119.49,
+        1.38,
+        129.13
+      ],
+      "to": [
+        -119.4889,
+        1.5659,
+        129.1341
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        -45.22,
+        2.92,
+        271.3
+      ],
+      "to": [
+        -45.2247,
+        3.2713,
+        271.2987
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_05",
+      "name": "Konvergenz-Fels",
+      "from": [
+        -20.68,
+        6.98,
+        -336.3
+      ],
+      "to": [
+        -20.6805,
+        7.2147,
+        -336.2969
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        86.63,
+        7.3,
+        214.5
+      ],
+      "to": [
+        86.6349,
+        7.4448,
+        214.5016
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -175.54,
+        1.86,
+        38.09
+      ],
+      "to": [
+        -175.5395,
+        2.0121,
+        41.0916
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_05",
+      "name": "Versunkener Fels",
+      "from": [
+        -233.67,
+        1.13,
+        1.87
+      ],
+      "to": [
+        -231.2728,
+        1.1526,
+        1.8704
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        181.68,
+        0.3,
+        52.64
+      ],
+      "to": [
+        181.6836,
+        0.6864,
+        52.6407
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        115.17,
+        0.09,
+        144.52
+      ],
+      "to": [
+        116.9713,
+        0.5486,
+        144.5227
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        212.78,
+        5.6,
+        -37.54
+      ],
+      "to": [
+        210.9781,
+        5.6537,
+        -37.5433
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -228.49,
+        2.58,
+        39.4
+      ],
+      "to": [
+        -228.4894,
+        2.7206,
+        39.3976
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -213.56,
+        2.57,
+        64.38
+      ],
+      "to": [
+        -213.5627,
+        2.7193,
+        64.3771
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -203.73,
+        0.61,
+        87.17
+      ],
+      "to": [
+        -201.3345,
+        0.4414,
+        87.1742
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -200.4,
+        0.37,
+        84.45
+      ],
+      "to": [
+        -199.7993,
+        0.5725,
+        84.4475
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -199.86,
+        1.77,
+        51.95
+      ],
+      "to": [
+        -199.8636,
+        1.8554,
+        51.9462
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -203.98,
+        5.31,
+        5.24
+      ],
+      "to": [
+        -203.9801,
+        5.1753,
+        5.2399
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -191.27,
+        0.41,
+        82.54
+      ],
+      "to": [
+        -191.2716,
+        0.8921,
+        82.5387
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -216.96,
+        2.46,
+        79.06
+      ],
+      "to": [
+        -215.756,
+        2.6645,
+        79.0559
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        206.6,
+        1.55,
+        10.9
+      ],
+      "to": [
+        205.3252,
+        1.4336,
+        9.6289
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_04",
+      "name": "Wurzelbogen",
+      "from": [
+        116.05,
+        0.32,
+        27.31
+      ],
+      "to": [
+        116.053,
+        0.4197,
+        27.31
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        -20.36,
+        10.79,
+        275.18
+      ],
+      "to": [
+        -20.3638,
+        10.9317,
+        275.1754
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -174.68,
+        2.47,
+        89.15
+      ],
+      "to": [
+        -174.6835,
+        2.3125,
+        89.149
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        -36.78,
+        5.16,
+        229.22
+      ],
+      "to": [
+        -36.7765,
+        5.4885,
+        229.2188
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_05",
+      "name": "Basaltbruch",
+      "from": [
+        179.67,
+        4.46,
+        -51.91
+      ],
+      "to": [
+        179.6653,
+        4.6973,
+        -51.909
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_05",
+      "name": "Basaltbruch",
+      "from": [
+        239.36,
+        6.22,
+        -89.47
+      ],
+      "to": [
+        238.091,
+        6.4192,
+        -90.7437
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_05",
+      "name": "Versunkener Fels",
+      "from": [
+        -195.56,
+        1.08,
+        72.78
+      ],
+      "to": [
+        -195.5622,
+        1.4302,
+        72.7833
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        173.95,
+        4.57,
+        -139.56
+      ],
+      "to": [
+        175.7927,
+        4.1562,
+        -141.1075
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        267.95,
+        2.81,
+        -85.12
+      ],
+      "to": [
+        267.9545,
+        6.2881,
+        -85.1191
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_05",
+      "name": "Versunkener Fels",
+      "from": [
+        -200.07,
+        -0.01,
+        118.98
+      ],
+      "to": [
+        -200.0653,
+        0.1602,
+        118.9845
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        267.16,
+        3.12,
+        -69.88
+      ],
+      "to": [
+        264.1616,
+        6.2888,
+        -69.8801
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        6.49,
+        12.62,
+        279.2
+      ],
+      "to": [
+        6.4897,
+        11.5519,
+        279.2023
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_01",
+      "name": "Aschenzypresse",
+      "from": [
+        278.48,
+        2.33,
+        -54.66
+      ],
+      "to": [
+        278.8925,
+        3.5483,
+        -52.2978
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -179.53,
+        2.0,
+        34.77
+      ],
+      "to": [
+        -179.5261,
+        2.1744,
+        34.7651
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -106.78,
+        7.7,
+        -303.43
+      ],
+      "to": [
+        -106.7817,
+        7.1268,
+        -303.4275
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -209.18,
+        4.21,
+        26.88
+      ],
+      "to": [
+        -209.1786,
+        4.0386,
+        26.8828
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -161.94,
+        2.0,
+        26.0
+      ],
+      "to": [
+        -164.945,
+        2.1133,
+        25.996
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_05",
+      "name": "Konvergenz-Fels",
+      "from": [
+        -2.68,
+        3.45,
+        -344.33
+      ],
+      "to": [
+        -2.68,
+        3.6153,
+        -344.3262
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -24.7,
+        6.7,
+        -278.32
+      ],
+      "to": [
+        -12.0965,
+        4.5191,
+        -278.3201
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_05",
+      "name": "Basaltbruch",
+      "from": [
+        203.51,
+        2.71,
+        -23.45
+      ],
+      "to": [
+        203.5129,
+        4.0007,
+        -23.4541
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_05",
+      "name": "Basaltbruch",
+      "from": [
+        279.06,
+        2.2,
+        -57.12
+      ],
+      "to": [
+        284.4618,
+        2.8753,
+        -57.1206
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        114.98,
+        0.85,
+        -105.63
+      ],
+      "to": [
+        114.982,
+        3.3029,
+        -105.634
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -116.11,
+        0.02,
+        -55.13
+      ],
+      "to": [
+        -116.105,
+        0.1787,
+        -55.128
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_05",
+      "name": "Versunkener Fels",
+      "from": [
+        -215.9,
+        2.47,
+        74.59
+      ],
+      "to": [
+        -213.6513,
+        2.761,
+        77.4061
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_02",
+      "name": "Riesiger Lamellenpilz",
+      "from": [
+        -259.28,
+        1.61,
+        26.37
+      ],
+      "to": [
+        -257.4407,
+        1.6118,
+        27.9126
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_03",
+      "name": "Sumpflilie",
+      "from": [
+        -230.79,
+        2.72,
+        69.55
+      ],
+      "to": [
+        -228.1872,
+        2.6811,
+        71.0495
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -138.54,
+        1.14,
+        -63.89
+      ],
+      "to": [
+        -138.539,
+        1.2865,
+        -63.888
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_04",
+      "name": "Schlackensäule",
+      "from": [
+        245.81,
+        0.01,
+        -121.3
+      ],
+      "to": [
+        245.8065,
+        0.2212,
+        -121.3035
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -30.0,
+        3.56,
+        -194.18
+      ],
+      "to": [
+        -29.9982,
+        3.7034,
+        -194.1813
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        32.6,
+        18.6,
+        236.18
+      ],
+      "to": [
+        32.5962,
+        18.4033,
+        236.1822
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -71.56,
+        5.65,
+        167.16
+      ],
+      "to": [
+        -71.1427,
+        5.5146,
+        169.5255
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_05",
+      "name": "Gletscherblock",
+      "from": [
+        -13.51,
+        6.68,
+        300.41
+      ],
+      "to": [
+        -13.5059,
+        7.3991,
+        300.4108
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -154.12,
+        1.94,
+        -334.34
+      ],
+      "to": [
+        -154.1187,
+        2.0295,
+        -334.3368
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_03",
+      "name": "Schleierfarn",
+      "from": [
+        -131.38,
+        3.43,
+        -359.09
+      ],
+      "to": [
+        -131.3828,
+        5.7347,
+        -359.0886
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        251.9,
+        6.25,
+        -70.03
+      ],
+      "to": [
+        260.1492,
+        6.2144,
+        -76.0292
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_03",
+      "name": "Schneesternblüte",
+      "from": [
+        52.53,
+        20.25,
+        244.31
+      ],
+      "to": [
+        52.5292,
+        19.4699,
+        244.3116
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_05",
+      "name": "Basaltbruch",
+      "from": [
+        222.88,
+        7.35,
+        -36.06
+      ],
+      "to": [
+        222.8828,
+        6.205,
+        -36.0555
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        -201.31,
+        3.68,
+        -31.85
+      ],
+      "to": [
+        -201.3125,
+        3.8826,
+        -31.8455
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -157.79,
+        3.05,
+        100.18
+      ],
+      "to": [
+        -158.391,
+        2.8014,
+        100.1801
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_05",
+      "name": "Waldfels mit Moos",
+      "from": [
+        58.61,
+        0.62,
+        182.38
+      ],
+      "to": [
+        58.6083,
+        0.7832,
+        182.3767
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        260.28,
+        4.89,
+        9.03
+      ],
+      "to": [
+        260.2767,
+        5.0,
+        9.0268
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        149.32,
+        1.97,
+        67.38
+      ],
+      "to": [
+        151.9181,
+        1.9977,
+        68.878
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -32.5,
+        9.85,
+        -329.35
+      ],
+      "to": [
+        -32.5036,
+        9.7491,
+        -329.3541
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        183.32,
+        6.93,
+        -84.76
+      ],
+      "to": [
+        183.3166,
+        6.7578,
+        -84.7644
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -67.13,
+        13.3,
+        -297.52
+      ],
+      "to": [
+        -65.3343,
+        12.6401,
+        -297.5216
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -76.77,
+        5.77,
+        -273.09
+      ],
+      "to": [
+        -76.7714,
+        5.8824,
+        -273.087
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_03",
+      "name": "Schleierfarn",
+      "from": [
+        -37.5,
+        8.27,
+        -290.42
+      ],
+      "to": [
+        -37.9253,
+        8.2562,
+        -290.8403
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -109.24,
+        7.01,
+        -339.51
+      ],
+      "to": [
+        -112.3626,
+        7.0429,
+        -345.9973
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -29.65,
+        9.66,
+        -323.34
+      ],
+      "to": [
+        -29.6515,
+        9.4402,
+        -323.3449
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        -220.79,
+        3.47,
+        113.27
+      ],
+      "to": [
+        -220.7861,
+        3.3391,
+        113.2717
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_04",
+      "name": "Eisnadelgruppe",
+      "from": [
+        35.25,
+        20.93,
+        248.1
+      ],
+      "to": [
+        35.2493,
+        18.0336,
+        248.1002
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        256.49,
+        3.61,
+        -93.5
+      ],
+      "to": [
+        256.4932,
+        6.2192,
+        -93.504
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_04",
+      "name": "Schlackensäule",
+      "from": [
+        215.05,
+        5.86,
+        -88.28
+      ],
+      "to": [
+        215.0492,
+        6.2469,
+        -88.2789
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        181.23,
+        1.93,
+        -5.5
+      ],
+      "to": [
+        183.6263,
+        1.6334,
+        -5.5045
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        208.94,
+        6.57,
+        -60.8
+      ],
+      "to": [
+        208.9447,
+        5.9658,
+        -60.8031
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_04",
+      "name": "Schlackensäule",
+      "from": [
+        244.43,
+        1.19,
+        -105.36
+      ],
+      "to": [
+        244.4338,
+        5.4009,
+        -105.3594
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -97.34,
+        9.88,
+        -286.27
+      ],
+      "to": [
+        -97.3361,
+        9.991,
+        -286.2727
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        234.89,
+        9.07,
+        -37.84
+      ],
+      "to": [
+        234.8917,
+        7.63,
+        -37.8433
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_04",
+      "name": "Rissfächer",
+      "from": [
+        -111.14,
+        6.95,
+        -319.55
+      ],
+      "to": [
+        -112.6375,
+        7.041,
+        -316.9507
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_03",
+      "name": "Schleierfarn",
+      "from": [
+        -139.85,
+        8.31,
+        -253.34
+      ],
+      "to": [
+        -139.8481,
+        8.1583,
+        -253.3415
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -55.3,
+        12.26,
+        -330.37
+      ],
+      "to": [
+        -55.3025,
+        9.8542,
+        -330.3721
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -32.39,
+        6.85,
+        245.53
+      ],
+      "to": [
+        -32.39,
+        6.7523,
+        245.5261
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        205.72,
+        7.87,
+        -75.35
+      ],
+      "to": [
+        205.7172,
+        7.4009,
+        -75.3519
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        205.84,
+        7.3,
+        -92.94
+      ],
+      "to": [
+        206.2594,
+        7.1965,
+        -92.5192
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        211.23,
+        6.67,
+        -126.12
+      ],
+      "to": [
+        211.2326,
+        6.4121,
+        -126.1218
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        198.41,
+        7.87,
+        -109.87
+      ],
+      "to": [
+        198.4148,
+        7.2083,
+        -109.8731
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        191.44,
+        8.89,
+        -89.49
+      ],
+      "to": [
+        191.4444,
+        8.7103,
+        -89.4873
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        215.7,
+        5.65,
+        -99.02
+      ],
+      "to": [
+        215.7038,
+        5.7854,
+        -99.0205
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        237.81,
+        1.56,
+        -112.47
+      ],
+      "to": [
+        237.815,
+        2.4743,
+        -112.4725
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        201.28,
+        8.35,
+        -80.53
+      ],
+      "to": [
+        201.283,
+        8.2067,
+        -80.5306
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        224.15,
+        7.79,
+        -31.16
+      ],
+      "to": [
+        224.1521,
+        6.6371,
+        -31.1557
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        213.39,
+        6.22,
+        -85.45
+      ],
+      "to": [
+        213.3877,
+        6.4246,
+        -85.4543
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -247.25,
+        0.67,
+        29.97
+      ],
+      "to": [
+        -247.2482,
+        1.6011,
+        29.9745
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_03",
+      "name": "Schleierfarn",
+      "from": [
+        -57.5,
+        11.53,
+        -333.86
+      ],
+      "to": [
+        -57.4956,
+        8.6848,
+        -333.8643
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -56.37,
+        8.97,
+        -344.52
+      ],
+      "to": [
+        -53.9659,
+        8.5048,
+        -344.52
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_04",
+      "name": "Eisnadelgruppe",
+      "from": [
+        -37.36,
+        5.21,
+        219.86
+      ],
+      "to": [
+        -37.3589,
+        5.3119,
+        219.8559
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_03",
+      "name": "Feuerkelch",
+      "from": [
+        226.98,
+        8.52,
+        -32.78
+      ],
+      "to": [
+        226.98,
+        7.3081,
+        -32.7845
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        103.31,
+        3.33,
+        291.77
+      ],
+      "to": [
+        103.3146,
+        3.4353,
+        291.7709
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -49.9,
+        8.16,
+        -349.43
+      ],
+      "to": [
+        -49.9022,
+        7.7337,
+        -349.4313
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -172.11,
+        5.47,
+        -283.42
+      ],
+      "to": [
+        -172.1058,
+        5.3847,
+        -283.4157
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        228.66,
+        1.8,
+        -134.09
+      ],
+      "to": [
+        228.6572,
+        1.9279,
+        -134.0919
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        74.31,
+        11.21,
+        237.11
+      ],
+      "to": [
+        74.3098,
+        11.3416,
+        237.1054
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_02",
+      "name": "Glutdornstrauch",
+      "from": [
+        226.52,
+        5.84,
+        -83.24
+      ],
+      "to": [
+        226.5176,
+        6.2217,
+        -83.2429
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -228.31,
+        2.24,
+        -19.35
+      ],
+      "to": [
+        -228.91,
+        2.188,
+        -19.3526
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_03",
+      "name": "Schleierfarn",
+      "from": [
+        -129.49,
+        3.51,
+        -308.63
+      ],
+      "to": [
+        -129.4875,
+        5.3119,
+        -308.6319
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        -21.02,
+        8.78,
+        283.81
+      ],
+      "to": [
+        -21.0241,
+        9.037,
+        283.8088
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        264.81,
+        3.28,
+        -99.99
+      ],
+      "to": [
+        264.8057,
+        5.5191,
+        -99.9907
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_03",
+      "name": "Schneesternblüte",
+      "from": [
+        -27.96,
+        7.65,
+        282.18
+      ],
+      "to": [
+        -27.9643,
+        7.8285,
+        282.1794
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        204.59,
+        7.6,
+        -91.29
+      ],
+      "to": [
+        205.863,
+        7.317,
+        -90.0159
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -56.24,
+        4.28,
+        -166.73
+      ],
+      "to": [
+        -54.7424,
+        4.3351,
+        -169.3295
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -91.79,
+        14.22,
+        -300.74
+      ],
+      "to": [
+        -90.5869,
+        7.8978,
+        -300.7436
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        103.54,
+        -0.01,
+        77.47
+      ],
+      "to": [
+        95.182,
+        -0.0329,
+        78.2715
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        81.64,
+        8.1,
+        222.59
+      ],
+      "to": [
+        81.641,
+        8.1854,
+        222.5921
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -110.68,
+        6.99,
+        -341.79
+      ],
+      "to": [
+        -110.2732,
+        6.9799,
+        -347.1717
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -97.06,
+        6.71,
+        -359.21
+      ],
+      "to": [
+        -97.0559,
+        6.9799,
+        -359.2138
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -54.17,
+        11.81,
+        -324.06
+      ],
+      "to": [
+        -54.1746,
+        10.577,
+        -324.0632
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -90.77,
+        10.37,
+        -312.74
+      ],
+      "to": [
+        -90.7661,
+        6.9799,
+        -312.7359
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -116.52,
+        5.11,
+        -302.6
+      ],
+      "to": [
+        -116.521,
+        6.3263,
+        -302.6036
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -110.83,
+        6.71,
+        -346.81
+      ],
+      "to": [
+        -112.1042,
+        6.9799,
+        -348.0869
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -8.52,
+        7.31,
+        -319.43
+      ],
+      "to": [
+        -9.7187,
+        7.0887,
+        -321.5056
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -77.76,
+        6.98,
+        -342.0
+      ],
+      "to": [
+        -75.133,
+        6.9799,
+        -346.017
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -96.77,
+        6.58,
+        -355.65
+      ],
+      "to": [
+        -97.6152,
+        6.9799,
+        -356.5
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -79.72,
+        16.99,
+        -304.17
+      ],
+      "to": [
+        -79.7199,
+        7.7984,
+        -304.1686
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        52.63,
+        18.32,
+        256.99
+      ],
+      "to": [
+        53.0588,
+        14.8071,
+        257.4105
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        -7.87,
+        7.09,
+        297.88
+      ],
+      "to": [
+        -7.8665,
+        8.2336,
+        297.8818
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        75.43,
+        6.66,
+        288.74
+      ],
+      "to": [
+        75.4288,
+        7.2497,
+        288.7373
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        67.32,
+        13.75,
+        270.39
+      ],
+      "to": [
+        67.3208,
+        12.7683,
+        270.3865
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        -1.92,
+        10.63,
+        249.98
+      ],
+      "to": [
+        -1.9163,
+        10.7467,
+        249.9754
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        57.34,
+        5.17,
+        305.71
+      ],
+      "to": [
+        57.3443,
+        10.7115,
+        305.7113
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        21.24,
+        16.71,
+        260.01
+      ],
+      "to": [
+        21.2364,
+        11.5025,
+        260.0071
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        7.04,
+        12.12,
+        280.9
+      ],
+      "to": [
+        7.4596,
+        11.3462,
+        281.3291
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        20.24,
+        4.83,
+        312.46
+      ],
+      "to": [
+        20.2408,
+        11.249,
+        312.4553
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        94.92,
+        9.72,
+        249.93
+      ],
+      "to": [
+        92.3176,
+        9.984,
+        248.4264
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        -8.35,
+        9.83,
+        288.87
+      ],
+      "to": [
+        -8.3511,
+        10.395,
+        288.87
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        70.08,
+        15.2,
+        264.65
+      ],
+      "to": [
+        70.0833,
+        14.7231,
+        264.6479
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        56.72,
+        1.5,
+        194.83
+      ],
+      "to": [
+        56.7231,
+        1.6711,
+        194.8312
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_02",
+      "name": "Prismenorchidee",
+      "from": [
+        -86.28,
+        14.43,
+        -296.07
+      ],
+      "to": [
+        -86.2825,
+        10.7857,
+        -296.0685
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        56.27,
+        10.17,
+        286.04
+      ],
+      "to": [
+        56.2674,
+        11.3429,
+        286.0382
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_04",
+      "name": "Eisnadelgruppe",
+      "from": [
+        -68.34,
+        3.33,
+        257.09
+      ],
+      "to": [
+        -68.3433,
+        3.4332,
+        257.0892
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_03",
+      "name": "Schneesternblüte",
+      "from": [
+        -13.63,
+        11.96,
+        278.29
+      ],
+      "to": [
+        -13.635,
+        11.6919,
+        278.2933
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_06",
+      "name": "Nebelpilzkolonie",
+      "from": [
+        -237.76,
+        4.58,
+        85.05
+      ],
+      "to": [
+        -235.9551,
+        3.3769,
+        85.0513
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        18.32,
+        3.26,
+        -177.68
+      ],
+      "to": [
+        18.7403,
+        2.9537,
+        -180.0461
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -135.02,
+        4.32,
+        -333.54
+      ],
+      "to": [
+        -135.0162,
+        6.599,
+        -333.5415
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        -18.64,
+        6.83,
+        221.42
+      ],
+      "to": [
+        -18.6381,
+        6.3772,
+        221.4228
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        31.46,
+        20.09,
+        246.82
+      ],
+      "to": [
+        31.4561,
+        17.581,
+        246.8179
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        113.22,
+        2.16,
+        -136.44
+      ],
+      "to": [
+        113.216,
+        3.9685,
+        -136.4424
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        216.85,
+        6.25,
+        -48.3
+      ],
+      "to": [
+        216.8529,
+        5.7492,
+        -48.2995
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        71.08,
+        8.51,
+        283.42
+      ],
+      "to": [
+        71.0837,
+        9.5502,
+        283.4196
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -115.55,
+        1.76,
+        59.38
+      ],
+      "to": [
+        -115.552,
+        1.8743,
+        59.375
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        10.32,
+        11.38,
+        234.95
+      ],
+      "to": [
+        10.3189,
+        11.2945,
+        234.9475
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        -7.7,
+        14.78,
+        272.04
+      ],
+      "to": [
+        -7.7028,
+        14.1632,
+        272.0423
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        23.13,
+        8.33,
+        302.37
+      ],
+      "to": [
+        23.5538,
+        11.3492,
+        302.7931
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_06",
+      "name": "Nebelpilzkolonie",
+      "from": [
+        -223.03,
+        2.07,
+        25.6
+      ],
+      "to": [
+        -223.0267,
+        2.2261,
+        25.6017
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        40.81,
+        1.7,
+        170.82
+      ],
+      "to": [
+        40.8124,
+        1.5265,
+        170.8238
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        4.01,
+        10.23,
+        241.87
+      ],
+      "to": [
+        4.0053,
+        10.4128,
+        241.8711
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -114.99,
+        1.55,
+        53.86
+      ],
+      "to": [
+        -114.993,
+        1.658,
+        53.861
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -82.47,
+        7.13,
+        -277.78
+      ],
+      "to": [
+        -82.4729,
+        7.3122,
+        -277.7806
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        100.24,
+        6.5,
+        234.59
+      ],
+      "to": [
+        100.2447,
+        6.6405,
+        234.5872
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -221.4,
+        2.91,
+        33.17
+      ],
+      "to": [
+        -221.4018,
+        2.8114,
+        33.1709
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_02",
+      "name": "Eisfarn",
+      "from": [
+        30.32,
+        4.8,
+        313.17
+      ],
+      "to": [
+        30.3226,
+        11.2953,
+        313.1657
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -117.57,
+        0.22,
+        -3.08
+      ],
+      "to": [
+        -117.571,
+        0.1894,
+        -4.882
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        205.78,
+        0.74,
+        -0.73
+      ],
+      "to": [
+        205.7845,
+        0.9964,
+        -0.7277
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        -0.33,
+        8.55,
+        225.03
+      ],
+      "to": [
+        -0.3282,
+        8.4109,
+        225.0341
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        20.75,
+        5.74,
+        307.52
+      ],
+      "to": [
+        20.7536,
+        11.3578,
+        307.5207
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        69.99,
+        10.92,
+        277.41
+      ],
+      "to": [
+        69.9946,
+        11.243,
+        277.4061
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -66.17,
+        4.84,
+        -262.7
+      ],
+      "to": [
+        -66.1669,
+        4.9258,
+        -262.7023
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -56.92,
+        10.64,
+        -291.33
+      ],
+      "to": [
+        -56.9215,
+        10.424,
+        -291.3262
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        272.97,
+        3.05,
+        -55.25
+      ],
+      "to": [
+        272.9676,
+        5.4551,
+        -53.4479
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_04",
+      "name": "Irrlicht-Schilf",
+      "from": [
+        -244.53,
+        1.46,
+        55.06
+      ],
+      "to": [
+        -245.3787,
+        2.7184,
+        55.9043
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        85.28,
+        7.53,
+        282.97
+      ],
+      "to": [
+        85.2835,
+        7.4418,
+        282.9696
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -216.47,
+        2.61,
+        68.98
+      ],
+      "to": [
+        -216.4676,
+        2.7024,
+        68.9846
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_04",
+      "name": "Irrlicht-Schilf",
+      "from": [
+        -200.71,
+        1.25,
+        75.09
+      ],
+      "to": [
+        -200.7087,
+        1.3688,
+        75.0866
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        191.83,
+        3.41,
+        -43.25
+      ],
+      "to": [
+        191.8274,
+        5.1746,
+        -43.2504
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        266.99,
+        3.69,
+        -59.19
+      ],
+      "to": [
+        263.7482,
+        6.2331,
+        -57.6326
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        -44.33,
+        6.31,
+        249.87
+      ],
+      "to": [
+        -44.3269,
+        6.132,
+        249.8661
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        35.21,
+        20.84,
+        246.56
+      ],
+      "to": [
+        35.8127,
+        18.3781,
+        246.556
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        267.7,
+        4.18,
+        -16.94
+      ],
+      "to": [
+        267.7039,
+        4.3052,
+        -16.9397
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_06",
+      "name": "Nebelpilzkolonie",
+      "from": [
+        -207.01,
+        4.9,
+        11.67
+      ],
+      "to": [
+        -207.0115,
+        4.8094,
+        11.6703
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P05_06",
+      "name": "Sternensporen",
+      "from": [
+        -56.06,
+        5.07,
+        -358.46
+      ],
+      "to": [
+        -56.0633,
+        5.1757,
+        -358.457
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_06",
+      "name": "Nebelpilzkolonie",
+      "from": [
+        -189.0,
+        0.55,
+        82.69
+      ],
+      "to": [
+        -189.0016,
+        0.8611,
+        82.6881
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -92.27,
+        5.59,
+        -270.32
+      ],
+      "to": [
+        -92.2736,
+        5.7161,
+        -270.3227
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P02_06",
+      "name": "Nebelpilzkolonie",
+      "from": [
+        -222.91,
+        2.64,
+        32.59
+      ],
+      "to": [
+        -222.9071,
+        2.7271,
+        32.5853
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P03_06",
+      "name": "Aschegras",
+      "from": [
+        237.34,
+        0.44,
+        -134.17
+      ],
+      "to": [
+        237.3403,
+        0.5753,
+        -134.1727
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "P04_06",
+      "name": "Silbergras",
+      "from": [
+        34.26,
+        14.46,
+        227.38
+      ],
+      "to": [
+        34.2555,
+        14.2195,
+        227.3787
+      ],
+      "reason": "Passender Freiraum: Vegetation/Gelände"
+    },
+    {
+      "id": "JE01",
+      "name": "Archmagistra Seraphine Voss",
+      "from": [
+        -59,
+        0.18,
+        83.72
+      ],
+      "to": [
+        -59.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Halle der Arkanarchitektur"
+    },
+    {
+      "id": "JE02",
+      "name": "Hochmarschall Alaric Veyr",
+      "from": [
+        -36,
+        0.18,
+        83.69
+      ],
+      "to": [
+        -36.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Bastion der Risswacht"
+    },
+    {
+      "id": "JE03",
+      "name": "Großmeister Dorian Falk",
+      "from": [
+        -14,
+        0.18,
+        83.84
+      ],
+      "to": [
+        -14.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Werkhalle der Maschinenseelen"
+    },
+    {
+      "id": "JE04",
+      "name": "Prima Alchemistin Ysara Dorn",
+      "from": [
+        14,
+        0.18,
+        83.78
+      ],
+      "to": [
+        14.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Konservatorium der Katalyse"
+    },
+    {
+      "id": "JE05",
+      "name": "Erster Kantor Lucien Marrow",
+      "from": [
+        36,
+        0.18,
+        83.9
+      ],
+      "to": [
+        36.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Halle des Weltenakkords"
+    },
+    {
+      "id": "JE06",
+      "name": "Älteste Thalia Meridian",
+      "from": [
+        59,
+        0.18,
+        83.99
+      ],
+      "to": [
+        59.0,
+        0.159,
+        83.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Observatorium der Epochen"
+    },
+    {
+      "id": "NN01",
+      "name": "Schwester Elara Voss",
+      "from": [
+        -52.2,
+        -0.01,
+        -39.5
+      ],
+      "to": [
+        -51.65,
+        0.157,
+        -37.85
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Zum Bernsteinlicht – Taverne und Lazarett"
+    },
+    {
+      "id": "NPC_KONV_WAECHTER",
+      "name": "Wächter der Konvergenz",
+      "from": [
+        0,
+        -0.01,
+        35
+      ],
+      "to": [
+        0.0,
+        -0.015,
+        36.8
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "M00",
+      "name": "Mira · Arkantechnik",
+      "from": [
+        42,
+        -0.01,
+        -24
+      ],
+      "to": [
+        44.0,
+        0.157,
+        -29.2
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Arkantechnik-Laden"
+    },
+    {
+      "id": "M04",
+      "name": "Nyra · Alchemie",
+      "from": [
+        55,
+        -0.01,
+        -24
+      ],
+      "to": [
+        57.0,
+        0.157,
+        -29.2
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Alchemie- und Kräuterhaus"
+    },
+    {
+      "id": "M01",
+      "name": "Rovan · Relikte",
+      "from": [
+        68,
+        -0.01,
+        -24
+      ],
+      "to": [
+        70.0,
+        0.157,
+        -29.2
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Relikt- und Runenhandel"
+    },
+    {
+      "id": "C17",
+      "name": "Stallmeisterin Runa",
+      "from": [
+        27,
+        -0.01,
+        -72
+      ],
+      "to": [
+        30.7,
+        -0.019,
+        -73.8
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "C18",
+      "name": "Begleiterhändlerin Luma",
+      "from": [
+        49,
+        -0.01,
+        -72
+      ],
+      "to": [
+        51.7,
+        0.157,
+        -77.45
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Lumas Begleiterhaus"
+    },
+    {
+      "id": "C15",
+      "name": "Tierpflegerin",
+      "from": [
+        67,
+        -0.01,
+        -74
+      ],
+      "to": [
+        67.0,
+        -0.019,
+        -75.1
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "C08",
+      "name": "Chronist",
+      "from": [
+        55,
+        -0.01,
+        17
+      ],
+      "to": [
+        50.1,
+        0.157,
+        27.2
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Ruhmeshalle"
+    },
+    {
+      "id": "C04",
+      "name": "Tempeldienerin",
+      "from": [
+        -55,
+        -0.01,
+        14
+      ],
+      "to": [
+        -55.0,
+        0.157,
+        35.6
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz im Kathedrale der Hüter der Konvergenz"
+    },
+    {
+      "id": "C20",
+      "name": "Späher Kael",
+      "from": [
+        11,
+        3.2,
+        172
+      ],
+      "to": [
+        11.0,
+        3.3423,
+        172.0
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "C23",
+      "name": "Pilger der Kinder des Lichts",
+      "from": [
+        -146,
+        2.34,
+        70
+      ],
+      "to": [
+        -146.0,
+        2.3355,
+        78.75
+      ],
+      "reason": "Freier Platz vor zugehörigem Gebäude"
+    },
+    {
+      "id": "C03",
+      "name": "Kinder des Lichts · Pilger",
+      "from": [
+        -218.93,
+        2.72,
+        59.29
+      ],
+      "to": [
+        -218.4305,
+        2.7077,
+        59.2937
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "C03",
+      "name": "Kinder des Lichts · Pilger",
+      "from": [
+        214.08,
+        5.79,
+        -48.44
+      ],
+      "to": [
+        214.0772,
+        5.6989,
+        -48.4408
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "C03",
+      "name": "Kinder des Lichts · Pilger",
+      "from": [
+        15.56,
+        15.15,
+        267.23
+      ],
+      "to": [
+        15.5601,
+        11.3643,
+        267.2284
+      ],
+      "reason": "Freier Arbeits- / Gesprächsplatz"
+    },
+    {
+      "id": "P01",
+      "name": "Nebelkatze",
+      "from": [
+        64,
+        -0.01,
+        -74
+      ],
+      "to": [
+        64.6,
+        -0.0106,
+        -88.8
+      ],
+      "reason": "Verkleinertes Tier im Gehege, getrennt von Tierpflegerin"
+    },
+    {
+      "id": "P02",
+      "name": "Funkelratte",
+      "from": [
+        67,
+        -0.01,
+        -74
+      ],
+      "to": [
+        67.0,
+        -0.0107,
+        -90.9
+      ],
+      "reason": "Verkleinertes Tier im Gehege, getrennt von Tierpflegerin"
+    },
+    {
+      "id": "P03",
+      "name": "Glutmoppel",
+      "from": [
+        70,
+        -0.01,
+        -74
+      ],
+      "to": [
+        70.0,
+        -0.0099,
+        -87.6
+      ],
+      "reason": "Verkleinertes Tier im Gehege, getrennt von Tierpflegerin"
+    },
+    {
+      "id": "T01",
+      "name": "Eisenläufer",
+      "from": [
+        22,
+        -0.01,
+        -73
+      ],
+      "to": [
+        21.9,
+        0.176,
+        -77.35
+      ],
+      "reason": "Freier Stallplatz; Tränke separat"
+    },
+    {
+      "id": "C01",
+      "name": "Stadtbürger",
+      "from": [
+        -82,
+        -0.01,
+        -39.68
+      ],
+      "to": [
+        -83.15,
+        -0.019,
+        2.1853
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C02",
+      "name": "Stadtbürgerin",
+      "from": [
+        -35.26,
+        -0.01,
+        64
+      ],
+      "to": [
+        -49.3122,
+        -0.019,
+        62.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C03",
+      "name": "Pilger",
+      "from": [
+        -53.84,
+        -0.01,
+        -65
+      ],
+      "to": [
+        -31.5395,
+        -0.019,
+        -66.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C05",
+      "name": "Straßenpflege",
+      "from": [
+        -51.39,
+        -0.01,
+        0
+      ],
+      "to": [
+        -62.6973,
+        -0.019,
+        -1.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C06",
+      "name": "Lastenträger",
+      "from": [
+        -58.8,
+        -0.01,
+        49
+      ],
+      "to": [
+        -60.7046,
+        -0.019,
+        50.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C07",
+      "name": "Schmied",
+      "from": [
+        -30.21,
+        -0.01,
+        -46
+      ],
+      "to": [
+        -42.057,
+        -0.019,
+        -44.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C09",
+      "name": "Gartenpfleger",
+      "from": [
+        82,
+        -0.01,
+        -16.52
+      ],
+      "to": [
+        80.85,
+        -0.019,
+        -4.8174
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C11",
+      "name": "Pilgerwache",
+      "from": [
+        49.45,
+        -0.01,
+        64
+      ],
+      "to": [
+        56.0936,
+        -0.019,
+        65.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C12",
+      "name": "Lagerwächter",
+      "from": [
+        19.39,
+        -0.01,
+        -65
+      ],
+      "to": [
+        44.8668,
+        -0.019,
+        -63.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C13",
+      "name": "Feldarbeiter",
+      "from": [
+        58.48,
+        -0.01,
+        0
+      ],
+      "to": [
+        66.7598,
+        -0.019,
+        1.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C14",
+      "name": "Stallknecht",
+      "from": [
+        51.52,
+        -0.01,
+        49
+      ],
+      "to": [
+        67.6549,
+        -0.019,
+        47.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C16",
+      "name": "Zuschauer – Konvergierter",
+      "from": [
+        59.22,
+        -0.01,
+        -46
+      ],
+      "to": [
+        53.1717,
+        -0.019,
+        -44.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C24",
+      "name": "Wächterin Maera",
+      "from": [
+        -82,
+        -0.01,
+        6.63
+      ],
+      "to": [
+        -80.85,
+        -0.019,
+        -12.0631
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C25",
+      "name": "Wächter Corvin",
+      "from": [
+        -63.64,
+        -0.01,
+        64
+      ],
+      "to": [
+        -57.1271,
+        -0.019,
+        65.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C26",
+      "name": "Wächter Roderik",
+      "from": [
+        -33.58,
+        -0.01,
+        -65
+      ],
+      "to": [
+        -32.0465,
+        -0.019,
+        -63.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C27",
+      "name": "Wächterin Isolde",
+      "from": [
+        -65.58,
+        -0.01,
+        0
+      ],
+      "to": [
+        -57.1686,
+        -0.019,
+        1.15
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "C28",
+      "name": "Zuschauer – Konvergierte",
+      "from": [
+        -69.2,
+        -0.01,
+        49
+      ],
+      "to": [
+        -64.589,
+        -0.019,
+        47.85
+      ],
+      "reason": "Durchgehend freier Gehweg"
+    },
+    {
+      "id": "M01_L01",
+      "from": [
+        -83.99097970419699,
+        136.29780495530946
+      ],
+      "to": [
+        -83.991,
+        134.598
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M02_L01",
+      "from": [
+        -148.84747856452347,
+        6.441544920192684
+      ],
+      "to": [
+        -144.851,
+        11.943
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M02_L01",
+      "from": [
+        -113.09545277018162,
+        -113.36923567368079
+      ],
+      "to": [
+        -111.479,
+        -112.844
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M02_L01",
+      "from": [
+        126.8842,
+        -123.7307
+      ],
+      "to": [
+        125.834,
+        -120.497
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M03_L05",
+      "from": [
+        -93.70100936935505,
+        -94.2277537881577
+      ],
+      "to": [
+        -105.019,
+        -90.55
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M03_L05",
+      "from": [
+        141.38717903605556,
+        -76.92639027208443
+      ],
+      "to": [
+        140.337,
+        -73.693
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M04_L05",
+      "from": [
+        122.56931692817366,
+        -60.28386858976247
+      ],
+      "to": [
+        120.953,
+        -59.759
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M04_L05",
+      "from": [
+        -176.7325,
+        11.5689
+      ],
+      "to": [
+        -175.157,
+        16.419
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M05_L10",
+      "from": [
+        -157.83288627778154,
+        3.5926562148515977
+      ],
+      "to": [
+        -154.681,
+        13.293
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M07_L15",
+      "from": [
+        -189.3024,
+        61.2763
+      ],
+      "to": [
+        -188.252,
+        58.043
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M07_L15",
+      "from": [
+        -212.3403,
+        74.3888
+      ],
+      "to": [
+        -210.724,
+        74.914
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M07_L15",
+      "from": [
+        -229.784,
+        28.7058
+      ],
+      "to": [
+        -228.084,
+        28.706
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M08_L15",
+      "from": [
+        -224.2749,
+        28.1635
+      ],
+      "to": [
+        -222.575,
+        28.163
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M08_L15",
+      "from": [
+        -217.4686,
+        -2.6766
+      ],
+      "to": [
+        -214.235,
+        -1.626
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M09_L20",
+      "from": [
+        -208.8211,
+        1.1025
+      ],
+      "to": [
+        -207.204,
+        1.628
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M10_L20",
+      "from": [
+        -186.5967,
+        62.0216
+      ],
+      "to": [
+        -184.897,
+        62.022
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M10_L20",
+      "from": [
+        -197.2799,
+        73.8606
+      ],
+      "to": [
+        -196.281,
+        75.236
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M10_L20",
+      "from": [
+        -226.3821,
+        29.7474
+      ],
+      "to": [
+        -223.631,
+        31.746
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M10_L20",
+      "from": [
+        -239.5721,
+        47.3308
+      ],
+      "to": [
+        -242.806,
+        48.381
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "C27",
+      "from": [
+        -195.355,
+        28.5253
+      ],
+      "to": [
+        -200.455,
+        28.525
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "C24",
+      "from": [
+        -193.0521,
+        35.6538
+      ],
+      "to": [
+        -191.352,
+        35.654
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M11_L25",
+      "from": [
+        241.3248,
+        -17.5202
+      ],
+      "to": [
+        243.025,
+        -17.52
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M11_L25",
+      "from": [
+        204.4382,
+        -58.7291
+      ],
+      "to": [
+        204.964,
+        -57.112
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M13_L30",
+      "from": [
+        199.7837,
+        -103.4586
+      ],
+      "to": [
+        201.484,
+        -103.459
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M13_L30",
+      "from": [
+        225.154,
+        -107.9989
+      ],
+      "to": [
+        222.403,
+        -109.997
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M13_L30",
+      "from": [
+        246.6095,
+        -39.1027
+      ],
+      "to": [
+        248.309,
+        -39.103
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M13_L30",
+      "from": [
+        251.5739,
+        -29.8558
+      ],
+      "to": [
+        254.325,
+        -27.857
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M13_L30",
+      "from": [
+        227.502,
+        -26.0058
+      ],
+      "to": [
+        229.202,
+        -26.006
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M14_L30",
+      "from": [
+        241.7053,
+        -42.7445
+      ],
+      "to": [
+        240.33,
+        -41.745
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M14_L30",
+      "from": [
+        249.0423,
+        -38.5654
+      ],
+      "to": [
+        252.442,
+        -38.565
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M14_L30",
+      "from": [
+        229.4676,
+        -25.672
+      ],
+      "to": [
+        232.868,
+        -25.672
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M14_L30",
+      "from": [
+        217.5129,
+        -32.2375
+      ],
+      "to": [
+        220.913,
+        -32.237
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "C27",
+      "from": [
+        237.8344,
+        -75.7389
+      ],
+      "to": [
+        232.333,
+        -71.742
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "C24",
+      "from": [
+        240.2528,
+        -69.956
+      ],
+      "to": [
+        237.626,
+        -61.872
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "C27",
+      "from": [
+        242.6047,
+        -64.1774
+      ],
+      "to": [
+        238.608,
+        -58.676
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M15_L35",
+      "from": [
+        76.8747,
+        257.5915
+      ],
+      "to": [
+        75.175,
+        257.591
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M16_L35",
+      "from": [
+        1.803,
+        264.9564
+      ],
+      "to": [
+        0.428,
+        265.956
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M17_L40",
+      "from": [
+        47.6834,
+        294.7309
+      ],
+      "to": [
+        46.107,
+        299.581
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M18_L40",
+      "from": [
+        56.2108,
+        247.7859
+      ],
+      "to": [
+        57.911,
+        247.786
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M18_L40",
+      "from": [
+        69.8056,
+        266.7314
+      ],
+      "to": [
+        71.506,
+        266.731
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M18_L40",
+      "from": [
+        1.5134,
+        264.5234
+      ],
+      "to": [
+        -0.485,
+        261.773
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M18_L40",
+      "from": [
+        5.2134,
+        264.0282
+      ],
+      "to": [
+        7.212,
+        266.779
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M19_L45",
+      "from": [
+        -51.2645,
+        -282.4286
+      ],
+      "to": [
+        -49.564,
+        -282.429
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M20_L45",
+      "from": [
+        -64.4217,
+        -347.8672
+      ],
+      "to": [
+        -62.722,
+        -347.867
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M21_L50",
+      "from": [
+        -56.8867,
+        -343.6287
+      ],
+      "to": [
+        -55.511,
+        -342.629
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M21_L50",
+      "from": [
+        -27.7119,
+        -319.468
+      ],
+      "to": [
+        -26.713,
+        -318.093
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M21_L50",
+      "from": [
+        -70.0319,
+        -283.7415
+      ],
+      "to": [
+        -71.031,
+        -282.366
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M22_L50",
+      "from": [
+        -34.1975,
+        -335.6785
+      ],
+      "to": [
+        -32.581,
+        -335.153
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "M22_L50",
+      "from": [
+        -75.5449,
+        -278.013
+      ],
+      "to": [
+        -76.07,
+        -276.396
+      ],
+      "reason": "Freier gegnerischer Lebensraum, abseits der Wege"
+    },
+    {
+      "id": "A03",
+      "name": "Bürgerhaus – Schiefergiebel",
+      "from": [
+        -48,
+        -0.01,
+        10
+      ],
+      "to": [
+        -61,
+        -0.01,
+        -10
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "M02",
+      "name": "Edda · Rüstungen",
+      "from": [
+        -43.5285,
+        -0.019,
+        8.75
+      ],
+      "to": [
+        -59.75,
+        -0.019,
+        -5.5285
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "A04",
+      "name": "Bürgerhaus – Mansarddach",
+      "from": [
+        -58,
+        -0.01,
+        8
+      ],
+      "to": [
+        -90,
+        -0.01,
+        -20
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "M17",
+      "name": "Dorian · Relikte",
+      "from": [
+        -53.397,
+        -0.019,
+        6.75
+      ],
+      "to": [
+        -85.397,
+        -0.019,
+        -21.25
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "W04",
+      "name": "Energiebrazier",
+      "from": [
+        -46.8196,
+        -0.01,
+        14.7745
+      ],
+      "to": [
+        -43.1,
+        -0.01,
+        13.1
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_01",
+      "name": "Schimmeresche",
+      "from": [
+        -90,
+        0.0218,
+        -20
+      ],
+      "to": [
+        -88.63,
+        0.0218,
+        -13.13
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "V05",
+      "name": "Dämmerlinde",
+      "from": [
+        -65.0,
+        0.042,
+        -10.4
+      ],
+      "to": [
+        -65.0,
+        0.042,
+        -16.4
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "V03",
+      "name": "Nachtfichte",
+      "from": [
+        -65.0,
+        0.0454,
+        10.4
+      ],
+      "to": [
+        -72.27,
+        0.0454,
+        27.95
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -86.4023,
+        -0.0347,
+        -19.771
+      ],
+      "to": [
+        -88.7,
+        -0.0347,
+        -25.31
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -58.8649,
+        -0.0347,
+        -13.0239
+      ],
+      "to": [
+        -56.09,
+        -0.0347,
+        -11.88
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -87.66,
+        -0.0406,
+        -18.1433
+      ],
+      "to": [
+        -91.9,
+        -0.0406,
+        -13.9
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -87.8289,
+        -0.0338,
+        -22.909
+      ],
+      "to": [
+        -86.68,
+        -0.0338,
+        -25.68
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        -90.957,
+        -0.0374,
+        -17.516
+      ],
+      "to": [
+        -94.65,
+        -0.0374,
+        -15.99
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        -89.3626,
+        -0.0392,
+        -16.9761
+      ],
+      "to": [
+        -92.7,
+        -0.0392,
+        -11.99
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -93.3063,
+        -0.0364,
+        -20.1062
+      ],
+      "to": [
+        -94.97,
+        -0.0364,
+        -22.6
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_02",
+      "name": "Lichtfarn",
+      "from": [
+        -56.4288,
+        -0.0344,
+        -11.0866
+      ],
+      "to": [
+        -53.43,
+        -0.0344,
+        -11.09
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -92.7879,
+        -0.0263,
+        -18.0853
+      ],
+      "to": [
+        -94.91,
+        -0.0263,
+        -20.21
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_03",
+      "name": "Moosblütenpolster",
+      "from": [
+        -87.7525,
+        -0.0344,
+        -20.7661
+      ],
+      "to": [
+        -85.26,
+        -0.0344,
+        -22.43
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -90.2192,
+        -0.0238,
+        -24.2844
+      ],
+      "to": [
+        -93.16,
+        -0.0238,
+        -24.87
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    },
+    {
+      "id": "P01_06",
+      "name": "Adergras",
+      "from": [
+        -92.9031,
+        -0.0214,
+        -22.4247
+      ],
+      "to": [
+        -95.4,
+        -0.0214,
+        -24.09
+      ],
+      "reason": "Kathedralen-Vorplatz: frei ausgerichtete Umgebung"
+    }
+  ],
+  "removed_objects": [
+    {
+      "id": "KC01",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "KC02",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "KC03",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "KC04",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "KC05",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "KC06",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "EX01",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    },
+    {
+      "id": "W21",
+      "reason": "Schnittmodell, Rüstungskristall oder redundanter Sockel nicht als freies Weltobjekt geeignet"
+    }
+  ],
+  "note": "Authored structural connections, pedestal statues, portal/entry, pipes, joined fences and target markers are intentional contact.",
+  "cathedral_forecourt": {
+    "bounds": [
+      -68.2,
+      3.0,
+      -41.8,
+      16.58
+    ],
+    "clear_approach_width_m": 10,
+    "moved_houses": 2,
+    "moved_merchants": 2,
+    "relocated_plants": 15,
+    "fixed_obstructions_on_axis": []
+  }
+}

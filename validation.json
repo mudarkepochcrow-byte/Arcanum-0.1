@@ -1,0 +1,3069 @@
+{
+  "models": 507,
+  "source_glb_total_bytes": 375166120,
+  "animations": 159,
+  "tracks": 11,
+  "skill_sounds": 36,
+  "tower_sha256": "ae56568e7a8d887a4a229b36b641c015a930233b29fb4ae59dac072a826d4fd3",
+  "model_details": [
+    {
+      "id": "V01",
+      "bytes": 3587048,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V02",
+      "bytes": 1498676,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V03",
+      "bytes": 2066900,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V04",
+      "bytes": 3415432,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V05",
+      "bytes": 2987012,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V06",
+      "bytes": 274952,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V07",
+      "bytes": 218960,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V08",
+      "bytes": 601904,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V09",
+      "bytes": 3570756,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V10",
+      "bytes": 925740,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V11",
+      "bytes": 811772,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V12",
+      "bytes": 1325184,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V13",
+      "bytes": 1316312,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V14",
+      "bytes": 655416,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V15",
+      "bytes": 915004,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V16",
+      "bytes": 206692,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V17",
+      "bytes": 156448,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V18",
+      "bytes": 187812,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V19",
+      "bytes": 204728,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V20",
+      "bytes": 211380,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V21",
+      "bytes": 271792,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V22",
+      "bytes": 225412,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V23",
+      "bytes": 99952,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "V24",
+      "bytes": 154624,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "V25",
+      "bytes": 128588,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "V26",
+      "bytes": 822844,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "V27",
+      "bytes": 213772,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V28",
+      "bytes": 420124,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V29",
+      "bytes": 795120,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "V30",
+      "bytes": 336500,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V31",
+      "bytes": 131492,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V32",
+      "bytes": 411244,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "V33",
+      "bytes": 203816,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "V34",
+      "bytes": 366868,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "A01",
+      "bytes": 1795752,
+      "meshes": 12,
+      "animations": 0
+    },
+    {
+      "id": "A02",
+      "bytes": 2294012,
+      "meshes": 13,
+      "animations": 0
+    },
+    {
+      "id": "A03",
+      "bytes": 1328032,
+      "meshes": 13,
+      "animations": 0
+    },
+    {
+      "id": "A04",
+      "bytes": 1377508,
+      "meshes": 13,
+      "animations": 0
+    },
+    {
+      "id": "A05",
+      "bytes": 1435768,
+      "meshes": 14,
+      "animations": 0
+    },
+    {
+      "id": "A06",
+      "bytes": 1388600,
+      "meshes": 14,
+      "animations": 0
+    },
+    {
+      "id": "A07",
+      "bytes": 1443216,
+      "meshes": 14,
+      "animations": 0
+    },
+    {
+      "id": "A08",
+      "bytes": 1520068,
+      "meshes": 15,
+      "animations": 0
+    },
+    {
+      "id": "A09",
+      "bytes": 693532,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "A10",
+      "bytes": 767848,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "A11",
+      "bytes": 755168,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "A12",
+      "bytes": 764408,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "A13",
+      "bytes": 1183824,
+      "meshes": 12,
+      "animations": 0
+    },
+    {
+      "id": "A14",
+      "bytes": 1345276,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "A15",
+      "bytes": 781376,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "A16",
+      "bytes": 896492,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "A17",
+      "bytes": 638184,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "A18",
+      "bytes": 282644,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "A19",
+      "bytes": 408440,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "A20",
+      "bytes": 570424,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "A21",
+      "bytes": 729608,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "A22",
+      "bytes": 893872,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "A23",
+      "bytes": 1138396,
+      "meshes": 12,
+      "animations": 0
+    },
+    {
+      "id": "A24",
+      "bytes": 1192864,
+      "meshes": 9,
+      "animations": 0
+    },
+    {
+      "id": "A25",
+      "bytes": 258824,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "A26",
+      "bytes": 270884,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "A27",
+      "bytes": 202488,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "C01",
+      "bytes": 599936,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C02",
+      "bytes": 632576,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C03",
+      "bytes": 671156,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C04",
+      "bytes": 677780,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C05",
+      "bytes": 590444,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C06",
+      "bytes": 624356,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C07",
+      "bytes": 630508,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C08",
+      "bytes": 655288,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C09",
+      "bytes": 645360,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C10",
+      "bytes": 707912,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C11",
+      "bytes": 749900,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C12",
+      "bytes": 749204,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C13",
+      "bytes": 609764,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C14",
+      "bytes": 636396,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C15",
+      "bytes": 685248,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C16",
+      "bytes": 642400,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C17",
+      "bytes": 608840,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C18",
+      "bytes": 678224,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C19",
+      "bytes": 752708,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C20",
+      "bytes": 648760,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C21",
+      "bytes": 712800,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C22",
+      "bytes": 650928,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C23",
+      "bytes": 752700,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C24",
+      "bytes": 718204,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C25",
+      "bytes": 706936,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C26",
+      "bytes": 738956,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C27",
+      "bytes": 746876,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "C28",
+      "bytes": 670688,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M00",
+      "bytes": 652516,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M01",
+      "bytes": 653420,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M02",
+      "bytes": 643740,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M03",
+      "bytes": 648644,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M04",
+      "bytes": 692360,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M11",
+      "bytes": 642304,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M12",
+      "bytes": 687056,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M13",
+      "bytes": 688652,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M14",
+      "bytes": 686988,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M15",
+      "bytes": 688820,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M16",
+      "bytes": 657824,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M17",
+      "bytes": 658724,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M18",
+      "bytes": 647900,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M19",
+      "bytes": 647496,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M20",
+      "bytes": 691216,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M21",
+      "bytes": 687616,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M22",
+      "bytes": 685956,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M25",
+      "bytes": 653420,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M26",
+      "bytes": 643740,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M27",
+      "bytes": 648644,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M28",
+      "bytes": 692360,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M29",
+      "bytes": 693952,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M30",
+      "bytes": 691148,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "M31",
+      "bytes": 687676,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "P01",
+      "bytes": 496040,
+      "meshes": 7,
+      "animations": 1
+    },
+    {
+      "id": "P02",
+      "bytes": 468672,
+      "meshes": 7,
+      "animations": 1
+    },
+    {
+      "id": "P03",
+      "bytes": 475612,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "T01",
+      "bytes": 893976,
+      "meshes": 9,
+      "animations": 1
+    },
+    {
+      "id": "E01",
+      "bytes": 563240,
+      "meshes": 7,
+      "animations": 1
+    },
+    {
+      "id": "E02",
+      "bytes": 570140,
+      "meshes": 8,
+      "animations": 1
+    },
+    {
+      "id": "E03",
+      "bytes": 529296,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "E04",
+      "bytes": 572652,
+      "meshes": 7,
+      "animations": 1
+    },
+    {
+      "id": "E05",
+      "bytes": 266416,
+      "meshes": 4,
+      "animations": 1
+    },
+    {
+      "id": "E06",
+      "bytes": 535544,
+      "meshes": 6,
+      "animations": 1
+    },
+    {
+      "id": "E07",
+      "bytes": 599400,
+      "meshes": 8,
+      "animations": 1
+    },
+    {
+      "id": "W01",
+      "bytes": 422624,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W02",
+      "bytes": 422528,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W03",
+      "bytes": 373276,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "W04",
+      "bytes": 204880,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W05",
+      "bytes": 321252,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W06",
+      "bytes": 238064,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W07",
+      "bytes": 233696,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W08",
+      "bytes": 379468,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W09",
+      "bytes": 147960,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W10",
+      "bytes": 194444,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W11",
+      "bytes": 112984,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W12",
+      "bytes": 289188,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W13",
+      "bytes": 284112,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W14",
+      "bytes": 153900,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W15",
+      "bytes": 159292,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W16",
+      "bytes": 162624,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W17",
+      "bytes": 431788,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W18",
+      "bytes": 213852,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W19",
+      "bytes": 404784,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "W20",
+      "bytes": 118536,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W21",
+      "bytes": 257244,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "S01",
+      "bytes": 570548,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "S02",
+      "bytes": 766684,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "S03",
+      "bytes": 618232,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "S04",
+      "bytes": 775840,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "W22",
+      "bytes": 200776,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W23",
+      "bytes": 89332,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W24",
+      "bytes": 344600,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W25",
+      "bytes": 203800,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W26",
+      "bytes": 202320,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W27",
+      "bytes": 227552,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W28",
+      "bytes": 370288,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W29",
+      "bytes": 244148,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W30",
+      "bytes": 160028,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W31",
+      "bytes": 277164,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W32",
+      "bytes": 277164,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W33",
+      "bytes": 160028,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W34",
+      "bytes": 86396,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W35",
+      "bytes": 163892,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W36",
+      "bytes": 88092,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W37",
+      "bytes": 100264,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W38",
+      "bytes": 8236,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W39",
+      "bytes": 93716,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W40",
+      "bytes": 211332,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "W41",
+      "bytes": 234708,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L01",
+      "bytes": 320088,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L02",
+      "bytes": 381016,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L03",
+      "bytes": 189212,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L04",
+      "bytes": 189320,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L05",
+      "bytes": 320076,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L06",
+      "bytes": 189320,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "L07",
+      "bytes": 329160,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "R01",
+      "bytes": 205580,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "R02",
+      "bytes": 197392,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "R03",
+      "bytes": 194144,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "R04",
+      "bytes": 152372,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D01",
+      "bytes": 369528,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "D02",
+      "bytes": 369420,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "D03",
+      "bytes": 501184,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "D04",
+      "bytes": 428448,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "D05",
+      "bytes": 526480,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "D06",
+      "bytes": 456368,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "D07",
+      "bytes": 696736,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "D08",
+      "bytes": 175148,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D09",
+      "bytes": 160056,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D10",
+      "bytes": 255360,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D11",
+      "bytes": 191288,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D12",
+      "bytes": 324512,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D13",
+      "bytes": 150944,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D14",
+      "bytes": 276592,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D15",
+      "bytes": 72320,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D16",
+      "bytes": 258388,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D17",
+      "bytes": 87976,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "JB01",
+      "bytes": 221536,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JB02",
+      "bytes": 222152,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JB03",
+      "bytes": 234424,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JB04",
+      "bytes": 236292,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JB05",
+      "bytes": 234528,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JB06",
+      "bytes": 228172,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "JE01",
+      "bytes": 1317396,
+      "meshes": 16,
+      "animations": 1
+    },
+    {
+      "id": "JE02",
+      "bytes": 1253080,
+      "meshes": 15,
+      "animations": 1
+    },
+    {
+      "id": "JE03",
+      "bytes": 1576196,
+      "meshes": 15,
+      "animations": 1
+    },
+    {
+      "id": "JE04",
+      "bytes": 1532732,
+      "meshes": 16,
+      "animations": 1
+    },
+    {
+      "id": "JE05",
+      "bytes": 1364556,
+      "meshes": 16,
+      "animations": 1
+    },
+    {
+      "id": "JE06",
+      "bytes": 1454280,
+      "meshes": 15,
+      "animations": 1
+    },
+    {
+      "id": "JH01",
+      "bytes": 1777576,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "JH02",
+      "bytes": 1400844,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "JH03",
+      "bytes": 1780264,
+      "meshes": 12,
+      "animations": 0
+    },
+    {
+      "id": "JH04",
+      "bytes": 1796752,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "JH05",
+      "bytes": 1692204,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "JH06",
+      "bytes": 1898136,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "KR11",
+      "bytes": 12324,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR12",
+      "bytes": 219260,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR13",
+      "bytes": 229276,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR14",
+      "bytes": 266412,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR15",
+      "bytes": 297908,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR16",
+      "bytes": 341024,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR21",
+      "bytes": 13264,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR22",
+      "bytes": 215804,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR23",
+      "bytes": 232400,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR24",
+      "bytes": 262308,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR25",
+      "bytes": 289080,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR26",
+      "bytes": 340076,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR31",
+      "bytes": 11396,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR32",
+      "bytes": 211752,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR33",
+      "bytes": 239668,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR34",
+      "bytes": 262956,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR35",
+      "bytes": 296380,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR36",
+      "bytes": 338212,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR41",
+      "bytes": 12376,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR42",
+      "bytes": 212376,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR43",
+      "bytes": 231252,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR44",
+      "bytes": 267112,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR45",
+      "bytes": 302976,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR46",
+      "bytes": 340144,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR51",
+      "bytes": 12352,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR52",
+      "bytes": 212676,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR53",
+      "bytes": 234652,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR54",
+      "bytes": 267692,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR55",
+      "bytes": 290044,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR56",
+      "bytes": 339176,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR61",
+      "bytes": 12244,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "KR62",
+      "bytes": 211672,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR63",
+      "bytes": 234548,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR64",
+      "bytes": 266620,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR65",
+      "bytes": 305072,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KR66",
+      "bytes": 340960,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "DK01",
+      "bytes": 347180,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "DK02",
+      "bytes": 184756,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK03",
+      "bytes": 231808,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK04",
+      "bytes": 202008,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK05",
+      "bytes": 251324,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK06",
+      "bytes": 424456,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK07",
+      "bytes": 350924,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK08",
+      "bytes": 142376,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK09",
+      "bytes": 641136,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "DK10",
+      "bytes": 113372,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK11",
+      "bytes": 193912,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK12",
+      "bytes": 515576,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "DK13",
+      "bytes": 28608,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK14",
+      "bytes": 147996,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK15",
+      "bytes": 225220,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK16",
+      "bytes": 370568,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK17",
+      "bytes": 254504,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK18",
+      "bytes": 288432,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK19",
+      "bytes": 265524,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK20",
+      "bytes": 254104,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK21",
+      "bytes": 259748,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK22",
+      "bytes": 483608,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK23",
+      "bytes": 246112,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK24",
+      "bytes": 431324,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK25",
+      "bytes": 833288,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK26",
+      "bytes": 381956,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK27",
+      "bytes": 446204,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK28",
+      "bytes": 347796,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK29",
+      "bytes": 133900,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "DK30",
+      "bytes": 404840,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK31",
+      "bytes": 207000,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK32",
+      "bytes": 473616,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK33",
+      "bytes": 348956,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK34",
+      "bytes": 351012,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DK35",
+      "bytes": 278300,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DK36",
+      "bytes": 325808,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "ME01",
+      "bytes": 265104,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "ME02",
+      "bytes": 273192,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "ME03",
+      "bytes": 296264,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "ME04",
+      "bytes": 265208,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "ME05",
+      "bytes": 400212,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "ME06",
+      "bytes": 124540,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "ME07",
+      "bytes": 124500,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "ME08",
+      "bytes": 82228,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "ME09",
+      "bytes": 186620,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "ME10",
+      "bytes": 190776,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "ME11",
+      "bytes": 160512,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "ME12",
+      "bytes": 76708,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "LT01",
+      "bytes": 19344,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT02",
+      "bytes": 19756,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT03",
+      "bytes": 29644,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT04",
+      "bytes": 29636,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT05",
+      "bytes": 38212,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT06",
+      "bytes": 27676,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT07",
+      "bytes": 10832,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT08",
+      "bytes": 50544,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT09",
+      "bytes": 27524,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "LT10",
+      "bytes": 13752,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "LT11",
+      "bytes": 20708,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "MT01",
+      "bytes": 83040,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "MT02",
+      "bytes": 59228,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "MT03",
+      "bytes": 249264,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "MT04",
+      "bytes": 33184,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "MT05",
+      "bytes": 120976,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "MT06",
+      "bytes": 63920,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "EX01",
+      "bytes": 637012,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "KC01",
+      "bytes": 37964,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KC02",
+      "bytes": 42228,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KC03",
+      "bytes": 107232,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KC04",
+      "bytes": 94432,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KC05",
+      "bytes": 42148,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "KC06",
+      "bytes": 59284,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "M01_L01",
+      "bytes": 814108,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M02_L01",
+      "bytes": 888356,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "M03_L05",
+      "bytes": 870292,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M04_L05",
+      "bytes": 993820,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "M05_L10",
+      "bytes": 811548,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M06_L10",
+      "bytes": 997544,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "M07_L15",
+      "bytes": 760052,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M08_L15",
+      "bytes": 979588,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M09_L20",
+      "bytes": 932776,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "M10_L20",
+      "bytes": 1140304,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "M11_L25",
+      "bytes": 1212228,
+      "meshes": 11,
+      "animations": 0
+    },
+    {
+      "id": "M12_L25",
+      "bytes": 1014664,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M13_L30",
+      "bytes": 681856,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M14_L30",
+      "bytes": 837948,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "M15_L35",
+      "bytes": 1037764,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M16_L35",
+      "bytes": 777352,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M17_L40",
+      "bytes": 853640,
+      "meshes": 6,
+      "animations": 0
+    },
+    {
+      "id": "M18_L40",
+      "bytes": 959168,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "M19_L45",
+      "bytes": 1233784,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "M20_L45",
+      "bytes": 583268,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "M21_L50",
+      "bytes": 1077064,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "M22_L50",
+      "bytes": 947008,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "B01_L10",
+      "bytes": 1360192,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "B02_L20",
+      "bytes": 1198704,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "B03_L30",
+      "bytes": 764236,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "B04_L40",
+      "bytes": 1038380,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "B05_L50",
+      "bytes": 1173764,
+      "meshes": 10,
+      "animations": 0
+    },
+    {
+      "id": "P01_01",
+      "bytes": 746136,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P01_02",
+      "bytes": 260872,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P01_03",
+      "bytes": 439752,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P01_04",
+      "bytes": 176600,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P01_05",
+      "bytes": 292316,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P01_06",
+      "bytes": 81648,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P02_01",
+      "bytes": 832124,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "P02_02",
+      "bytes": 499316,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P02_03",
+      "bytes": 427736,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P02_04",
+      "bytes": 190412,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P02_05",
+      "bytes": 290416,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P02_06",
+      "bytes": 1031436,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P03_01",
+      "bytes": 496356,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P03_02",
+      "bytes": 344312,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "P03_03",
+      "bytes": 436460,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P03_04",
+      "bytes": 212904,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P03_05",
+      "bytes": 224380,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P03_06",
+      "bytes": 89460,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P04_01",
+      "bytes": 668400,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P04_02",
+      "bytes": 286400,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P04_03",
+      "bytes": 471248,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P04_04",
+      "bytes": 220616,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P04_05",
+      "bytes": 232096,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P04_06",
+      "bytes": 94404,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P05_01",
+      "bytes": 472908,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P05_02",
+      "bytes": 255476,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P05_03",
+      "bytes": 423520,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "P05_04",
+      "bytes": 216436,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P05_05",
+      "bytes": 223684,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "P05_06",
+      "bytes": 630548,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "Z_C01",
+      "bytes": 12076,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "Z_C02",
+      "bytes": 12072,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "Z_C03",
+      "bytes": 12092,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "Z_C04",
+      "bytes": 12092,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "Z_C05",
+      "bytes": 12092,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "Z_C06",
+      "bytes": 12072,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "D01_L10",
+      "bytes": 2132812,
+      "meshes": 14,
+      "animations": 0
+    },
+    {
+      "id": "D02_L20",
+      "bytes": 3145112,
+      "meshes": 20,
+      "animations": 0
+    },
+    {
+      "id": "D03_L30",
+      "bytes": 2392456,
+      "meshes": 19,
+      "animations": 0
+    },
+    {
+      "id": "D04_L40",
+      "bytes": 2237696,
+      "meshes": 21,
+      "animations": 0
+    },
+    {
+      "id": "D05_L50",
+      "bytes": 2751972,
+      "meshes": 28,
+      "animations": 0
+    },
+    {
+      "id": "DP01",
+      "bytes": 549416,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DP02",
+      "bytes": 688112,
+      "meshes": 4,
+      "animations": 0
+    },
+    {
+      "id": "DP03",
+      "bytes": 444212,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DP04",
+      "bytes": 457892,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "DP05",
+      "bytes": 442484,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "NPC_KONV_WAECHTER",
+      "bytes": 2756572,
+      "meshes": 18,
+      "animations": 2
+    },
+    {
+      "id": "NH01",
+      "bytes": 1927444,
+      "meshes": 14,
+      "animations": 0
+    },
+    {
+      "id": "NN01",
+      "bytes": 724676,
+      "meshes": 8,
+      "animations": 0
+    },
+    {
+      "id": "NS01",
+      "bytes": 949176,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "NS02",
+      "bytes": 823804,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "NS03",
+      "bytes": 979400,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "NS04",
+      "bytes": 815928,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "GW02_L45",
+      "bytes": 150552,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L10",
+      "bytes": 1240348,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L20",
+      "bytes": 1451212,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L40",
+      "bytes": 202864,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L30",
+      "bytes": 1635180,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "GW02_L05",
+      "bytes": 170028,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L10",
+      "bytes": 300424,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "GR02_L15",
+      "bytes": 1112052,
+      "meshes": 27,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L30",
+      "bytes": 215080,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L50",
+      "bytes": 2234624,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L40",
+      "bytes": 168388,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L30",
+      "bytes": 141900,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L50",
+      "bytes": 178376,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L01",
+      "bytes": 1049548,
+      "meshes": 26,
+      "animations": 0
+    },
+    {
+      "id": "GW01_L25",
+      "bytes": 46396,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L20",
+      "bytes": 1243068,
+      "meshes": 31,
+      "animations": 0
+    },
+    {
+      "id": "GW01_L15",
+      "bytes": 113568,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L50",
+      "bytes": 2186712,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L01",
+      "bytes": 91824,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L10",
+      "bytes": 1120280,
+      "meshes": 31,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L20",
+      "bytes": 1444156,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L01",
+      "bytes": 138992,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L40",
+      "bytes": 1650492,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L40",
+      "bytes": 359540,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L10",
+      "bytes": 1092964,
+      "meshes": 30,
+      "animations": 0
+    },
+    {
+      "id": "GR01_L25",
+      "bytes": 1340296,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L30",
+      "bytes": 1533504,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L10",
+      "bytes": 1131316,
+      "meshes": 31,
+      "animations": 0
+    },
+    {
+      "id": "GR02_L35",
+      "bytes": 1501112,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L30",
+      "bytes": 195552,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L10",
+      "bytes": 1072932,
+      "meshes": 31,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L01",
+      "bytes": 1163180,
+      "meshes": 27,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L50",
+      "bytes": 108736,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L50",
+      "bytes": 280240,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L40",
+      "bytes": 1968848,
+      "meshes": 33,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L40",
+      "bytes": 1661844,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L40",
+      "bytes": 1632976,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L01",
+      "bytes": 1060588,
+      "meshes": 26,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L30",
+      "bytes": 359492,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "GW02_L25",
+      "bytes": 176852,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L50",
+      "bytes": 2199416,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "AR06_L40",
+      "bytes": 1705516,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L50",
+      "bytes": 2526280,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "GR02_L45",
+      "bytes": 1597020,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L01",
+      "bytes": 197548,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L30",
+      "bytes": 1575096,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L20",
+      "bytes": 340340,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "GR01_L35",
+      "bytes": 1495444,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L10",
+      "bytes": 91824,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L20",
+      "bytes": 151776,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L20",
+      "bytes": 1432868,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L20",
+      "bytes": 1307348,
+      "meshes": 31,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L01",
+      "bytes": 300424,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L01",
+      "bytes": 152132,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "GW02_L35",
+      "bytes": 131592,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L50",
+      "bytes": 2158972,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L30",
+      "bytes": 1884344,
+      "meshes": 33,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L20",
+      "bytes": 110224,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "GW01_L05",
+      "bytes": 105928,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L40",
+      "bytes": 1849980,
+      "meshes": 33,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L30",
+      "bytes": 78152,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "GR01_L45",
+      "bytes": 1550588,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "WA02_L40",
+      "bytes": 85704,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "GR02_L25",
+      "bytes": 1213684,
+      "meshes": 28,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L40",
+      "bytes": 219404,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L50",
+      "bytes": 245944,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L40",
+      "bytes": 179992,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L10",
+      "bytes": 197548,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L50",
+      "bytes": 262292,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L20",
+      "bytes": 221780,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "GR01_L05",
+      "bytes": 1091532,
+      "meshes": 28,
+      "animations": 0
+    },
+    {
+      "id": "WA04_L50",
+      "bytes": 429564,
+      "meshes": 3,
+      "animations": 0
+    },
+    {
+      "id": "GR02_L05",
+      "bytes": 980344,
+      "meshes": 27,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L30",
+      "bytes": 1791836,
+      "meshes": 33,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L10",
+      "bytes": 152132,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA06_L20",
+      "bytes": 167876,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "GW02_L15",
+      "bytes": 167140,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR04_L20",
+      "bytes": 1490408,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR02_L01",
+      "bytes": 1006732,
+      "meshes": 26,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L01",
+      "bytes": 207404,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L01",
+      "bytes": 995604,
+      "meshes": 26,
+      "animations": 0
+    },
+    {
+      "id": "GW01_L35",
+      "bytes": 116344,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L10",
+      "bytes": 1250408,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "AR01_L50",
+      "bytes": 2123980,
+      "meshes": 24,
+      "animations": 0
+    },
+    {
+      "id": "GR01_L15",
+      "bytes": 1259064,
+      "meshes": 29,
+      "animations": 0
+    },
+    {
+      "id": "AR05_L30",
+      "bytes": 1532108,
+      "meshes": 32,
+      "animations": 0
+    },
+    {
+      "id": "WA05_L10",
+      "bytes": 207404,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "GW01_L45",
+      "bytes": 101736,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L30",
+      "bytes": 162284,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "AR03_L01",
+      "bytes": 1163636,
+      "meshes": 27,
+      "animations": 0
+    },
+    {
+      "id": "WA01_L10",
+      "bytes": 138992,
+      "meshes": 2,
+      "animations": 0
+    },
+    {
+      "id": "WA03_L20",
+      "bytes": 207288,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "PLAYER",
+      "bytes": 46196044,
+      "meshes": 43,
+      "animations": 86
+    },
+    {
+      "id": "TOWER",
+      "bytes": 17565180,
+      "meshes": 69,
+      "animations": 2
+    },
+    {
+      "id": "CITY_GROUND",
+      "bytes": 2077908,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "WORLD_GROUND",
+      "bytes": 3179956,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "DX01",
+      "bytes": 1227896,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "DX02",
+      "bytes": 1141712,
+      "meshes": 7,
+      "animations": 0
+    },
+    {
+      "id": "DX03",
+      "bytes": 1215916,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "DX04",
+      "bytes": 1205540,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "DX05",
+      "bytes": 1455232,
+      "meshes": 5,
+      "animations": 0
+    },
+    {
+      "id": "LIFT_DOCK",
+      "bytes": 22600,
+      "meshes": 17,
+      "animations": 0
+    },
+    {
+      "id": "RIDE_REIN",
+      "bytes": 3028,
+      "meshes": 1,
+      "animations": 0
+    },
+    {
+      "id": "RIDE_STIRRUP",
+      "bytes": 5580,
+      "meshes": 4,
+      "animations": 0
+    }
+  ],
+  "world_checks": {
+    "city_buildings_reachable": 58,
+    "all_city_buildings": 58,
+    "scene_objects": 1616,
+    "enemy_homes": 139,
+    "original_tower_unchanged": true,
+    "new_prologue_state_machine": "passed",
+    "lift_walk_in_and_2_5s": "passed",
+    "physical_dock_paths": "passed",
+    "mounted_pose_and_reins": "passed",
+    "full_visual_playthrough": false,
+    "cathedral_forecourt_clear": true,
+    "cathedral_houses_relocated": 2,
+    "world_fog_shader_compiled_and_linked": true,
+    "tower_distance_cutoff_removed": true,
+    "world_fade_and_preloading": true
+  }
+}
