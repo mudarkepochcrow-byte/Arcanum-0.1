@@ -131,7 +131,7 @@ function createArt(canvas){
   // Compact readable instrument labels, integrated with rims.
   plate(chamfer(29,194,164,26,6),job,2);text('VITALITÄT  '+Math.round(state.health*state.maxHP)+' / '+state.maxHP,111,207,12,'#f0b3a4','center','system-ui');
   plate(chamfer(807,194,164,26,6),job,2);text(job.resource.toUpperCase()+'  '+Math.round(state.energy)+'/100',889,207,11,job.color,'center','system-ui');
-  if(opts.labels){text(job.name.toUpperCase()+'  ·  ST. '+state.level,500,15,14,job.color);text('EP '+Math.floor(xp*450)+' / 450',500,203,9,'#e1c291','center','system-ui')}
+  if(opts.labels){text(job.name.toUpperCase()+'  ·  ST. '+state.level,500,15,14,job.color);text('EP '+state.xpPoints+' / '+(state.level*100),500,205,10,'#e1c291','center','system-ui')}
   return c;
  }
  return {hud,health,energy,crest,skillIcon,plate,bolt,circle,stroke,polygon,ring,radial,lin,text};

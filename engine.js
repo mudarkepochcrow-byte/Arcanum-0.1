@@ -113,16 +113,62 @@ const SKY={};for(let k of ['forward','right','up','sun','moon','horizon','ratio'
 function sunState(minutes){let angle=(minutes/1440-.25)*TAU,sun=norm([Math.cos(angle),Math.sin(angle)*.97,.21]),moon=mul(sun,-1),v=clamp((sun[1]+.12)/.36,0,1),day=v*v*(3-2*v),twilight=Math.exp(-Math.pow(sun[1]/.17,2));return {sun,moon,day,twilight,time:minutes/60};}
 function drawSky(state,horizon,ratio){gl.disable(gl.DEPTH_TEST);gl.depthMask(false);gl.useProgram(skyProgram);gl.bindVertexArray(skyVAO);for(let [k,v] of Object.entries({forward:viewDir,right:viewRight,up:viewUp,sun:state.sun,moon:state.moon,horizon}))gl.uniform3fv(SKY[k],v);gl.uniform1f(SKY.ratio,ratio);gl.uniform1f(SKY.day,state.day);gl.uniform1f(SKY.twilight,state.twilight);gl.uniform1f(SKY.time,state.time);gl.drawArrays(gl.TRIANGLES,0,3);gl.depthMask(true);gl.enable(gl.DEPTH_TEST);}
 const comps={SCALAR:1,VEC2:2,VEC3:3,VEC4:4,MAT4:16},types={5120:Int8Array,5121:Uint8Array,5122:Int16Array,5123:Uint16Array,5125:Uint32Array,5126:Float32Array};
+const assetIds=new Set(ARC.files);
 const loaded=new Map(),pending=new Map(),queue=[], failures=new Map();let busy=0;
-function loadAsset(id,priority=0){if(loaded.has(id))return Promise.resolve(loaded.get(id));if(pending.has(id))return pending.get(id).promise;if(failures.has(id))return Promise.reject(failures.get(id));if(!ARC.files.includes(id))return Promise.reject(Error('Unbekanntes Modell '+id));let res,rej,promise=new Promise((a,b)=>{res=a;rej=b});pending.set(id,{promise,res,rej});queue.push({id,priority});queue.sort((a,b)=>b.priority-a.priority);pump();return promise}
+function loadAsset(id,priority=0){if(loaded.has(id))return Promise.resolve(loaded.get(id));if(pending.has(id)){
+ const item=queue.find(q=>q.id===id);
+ if(item&&item.priority<priority){item.priority=priority;queue.sort((a,b)=>b.priority-a.priority)}
+ return pending.get(id).promise;
+}if(failures.has(id))return Promise.reject(failures.get(id));if(!assetIds.has(id))return Promise.reject(Error('Unbekanntes Modell '+id));let res,rej,promise=new Promise((a,b)=>{res=a;rej=b});pending.set(id,{promise,res,rej});queue.push({id,priority});queue.sort((a,b)=>b.priority-a.priority);pump();return promise}
 function pump(){while(busy<3&&queue.length){let {id}=queue.shift();busy++;let s=document.createElement('script');s.src='models/'+id+'.js';s.async=true;s.onerror=()=>{fail(id,Error('Modell fehlt: '+id));s.remove()};s.onload=()=>s.remove();document.head.append(s)}}
 function fail(id,e){console.error(id,e);failures.set(id,e);let p=pending.get(id);pending.delete(id);busy--;p?.rej(e);pump()}
 window.ARC_DATA=async(id,s)=>{try{let binary=atob(s),bytes=new Uint8Array(binary.length);for(let i=0;i<binary.length;i++)bytes[i]=binary.charCodeAt(i);let buf=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer(),v=new DataView(buf);if(v.getUint32(0,true)!==0x46546c67)throw Error('GLB ungültig');let n=v.getUint32(12,true),g=JSON.parse(new TextDecoder().decode(new Uint8Array(buf,20,n))),bin=new Uint8Array(buf,28+n);let a=new Asset(g,bin);a.readyAt=performance.now();loaded.set(id,a);let p=pending.get(id);pending.delete(id);busy--;p?.res(a);pump()}catch(e){fail(id,e)}};
+const anisotropy=gl.getExtension("EXT_texture_filter_anisotropic");
+const filterLimit=anisotropy?Math.min(8,gl.getParameter(anisotropy.MAX_TEXTURE_MAX_ANISOTROPY_EXT)||1):1;
+// All materials use the same WebGL sampler settings. Compare the complete
+// encoded image before sharing a texture across independent GLB packages.
+const sharedTextures=new Map();
+function sameBytes(a,b){
+ if(a.length!==b.length)return false;
+ for(let i=0;i<a.length;i++)if(a[i]!==b[i])return false;
+ return true;
+}
+function textureForImage(bytes,mime){
+ const key=mime+':'+bytes.length;
+ const bucket=sharedTextures.get(key)||[];
+ for(const entry of bucket)if(sameBytes(entry.bytes,bytes))return entry.texture;
+ const texture=gl.createTexture();
+ bucket.push({bytes,texture});
+ sharedTextures.set(key,bucket);
+ gl.bindTexture(gl.TEXTURE_2D,texture);
+ gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([180,180,180,255]));
+ const url=URL.createObjectURL(new Blob([bytes],{type:mime})),img=new Image();
+ img.onload=()=>{
+  gl.bindTexture(gl.TEXTURE_2D,texture);
+  gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+  gl.generateMipmap(gl.TEXTURE_2D);
+  if(anisotropy)gl.texParameterf(gl.TEXTURE_2D,anisotropy.TEXTURE_MAX_ANISOTROPY_EXT,filterLimit);
+  URL.revokeObjectURL(url);
+ };
+ img.onerror=()=>{URL.revokeObjectURL(url);console.error('Textur konnte nicht geladen werden',key)};
+ img.src=url;
+ return texture;
+}
 class Asset{
  constructor(g,bin){this.g=g;this.bin=bin;this.buffers=new Map();this.tex=new Map();this.prims=new Map();this.cpu=new Map();this.names=new Map(g.nodes.map((n,i)=>[n.name,i]));this.parents=new Map();g.nodes.forEach((n,i)=>{for(let c of n.children||[])this.parents.set(c,i)});this.base=g.nodes.map(trs);this.world=this.pose(null,0);this.items=[];let stack=g.scenes[g.scene||0].nodes.slice();while(stack.length){let i=stack.pop(),n=g.nodes[i];if(n.mesh!==undefined)this.items.push(i);stack.push(...(n.children||[]))}this.anims=new Map((g.animations||[]).map(a=>[a.name,a]));}
  raw(i){if(this.cpu.has(i))return this.cpu.get(i);let a=this.g.accessors[i],v=this.g.bufferViews[a.bufferView],T=types[a.componentType],n=comps[a.type],off=(v.byteOffset||0)+(a.byteOffset||0),r=new T(this.bin.buffer,this.bin.byteOffset+off,a.count*n);this.cpu.set(i,r);return r}
  buffer(i,t){let key=i+':'+t;if(this.buffers.has(key))return this.buffers.get(key);let v=this.g.bufferViews[i],b=gl.createBuffer();gl.bindBuffer(t,b);gl.bufferData(t,this.bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength),gl.STATIC_DRAW);this.buffers.set(key,b);return b}
- texture(i){if(i==null)return null;if(this.tex.has(i))return this.tex.get(i);let g=this.g,t=gl.createTexture();this.tex.set(i,t);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([180,180,180,255]));let im=g.images[g.textures[i].source],v=g.bufferViews[im.bufferView],url=URL.createObjectURL(new Blob([this.bin.subarray(v.byteOffset||0,(v.byteOffset||0)+v.byteLength)],{type:im.mimeType})),img=new Image();img.onload=()=>{gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.generateMipmap(gl.TEXTURE_2D);let ext=gl.getExtension?.("EXT_texture_filter_anisotropic");if(ext){gl.texParameterf(gl.TEXTURE_2D,ext.TEXTURE_MAX_ANISOTROPY_EXT,Math.min(8,gl.getParameter(ext.MAX_TEXTURE_MAX_ANISOTROPY_EXT)||1))}URL.revokeObjectURL(url)};img.onerror=()=>URL.revokeObjectURL(url);img.src=url;return t}
+ texture(i){
+  if(i==null)return null;
+  if(!this.tex.has(i)){
+   const image=this.g.images[this.g.textures[i].source],view=this.g.bufferViews[image.bufferView];
+   const offset=view.byteOffset||0;
+   this.tex.set(i,textureForImage(this.bin.subarray(offset,offset+view.byteLength),image.mimeType));
+  }
+  return this.tex.get(i);
+ }
  primitive(q){if(this.prims.has(q))return this.prims.get(q);let g=this.g,vao=gl.createVertexArray();gl.bindVertexArray(vao);for(let [k,slot,n] of [['POSITION',0,3],['NORMAL',1,3],['TEXCOORD_0',2,2],['JOINTS_0',3,4],['WEIGHTS_0',4,4],['COLOR_0',5,4]]){if(q.attributes[k]==null)continue;let a=g.accessors[q.attributes[k]],v=g.bufferViews[a.bufferView];gl.bindBuffer(gl.ARRAY_BUFFER,this.buffer(a.bufferView,gl.ARRAY_BUFFER));gl.enableVertexAttribArray(slot);gl.vertexAttribPointer(slot,comps[a.type],a.componentType,!!a.normalized,v.byteStride||0,a.byteOffset||0)}let a=g.accessors[q.indices];gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,this.buffer(a.bufferView,gl.ELEMENT_ARRAY_BUFFER));let m=g.materials?.[q.material]||{},p=m.pbrMetallicRoughness||{},o={vao,type:a.componentType,count:a.count,offset:a.byteOffset||0,base:p.baseColorFactor||[1,1,1,1],em:(m.emissiveFactor||[0,0,0]).map(x=>x*(m.extensions?.KHR_materials_emissive_strength?.emissiveStrength||1)),metal:p.metallicFactor??0,rough:p.roughnessFactor??.6,t:this.texture(p.baseColorTexture?.index),nt:this.texture(m.normalTexture?.index),name:m.name||'',alpha:m.alphaMode==='BLEND'?2:m.alphaMode==='MASK'?1:0,cut:m.alphaCutoff??.5,vc:q.attributes.COLOR_0!=null,po:g.accessors[q.attributes.POSITION].extras?.arcOffset||[0,0,0],ps:g.accessors[q.attributes.POSITION].extras?.arcScale||[1,1,1],uo:g.accessors[q.attributes.TEXCOORD_0]?.extras?.arcOffset||[0,0],us:g.accessors[q.attributes.TEXCOORD_0]?.extras?.arcScale||[1,1]};this.prims.set(q,o);return o}
  duration(a){if(!a)return 0;return a.extras?.duration||Math.max(...a.samplers.map(s=>{let t=this.raw(s.input);return t[t.length-1]}))}
  pose(anim,t,extra=null,overrides=null){let g=this.g,local=new Map();for(let [a,time] of [[anim,t],...(extra?[extra]:[])])if(a){for(let ch of a.channels){let s=a.samplers[ch.sampler],ts=this.raw(s.input),vv=this.raw(s.output),n=comps[g.accessors[s.output].type],lo=0,hi=ts.length-1;if(time<=ts[0])hi=0;else if(time>=ts[hi])lo=hi;else while(hi-lo>1){let m=(hi+lo)>>1;if(ts[m]<=time)lo=m;else hi=m}let f=lo===hi?0:clamp((time-ts[lo])/(ts[hi]-ts[lo]),0,1),v=[],sg=1;if(n===4){let d=0;for(let k=0;k<n;k++)d+=vv[lo*n+k]*vv[hi*n+k];if(d<0)sg=-1}for(let k=0;k<n;k++)v.push(vv[lo*n+k]*(1-f)+vv[hi*n+k]*sg*f);if(n===4)v=norm(v);let id=ch.target.node,x=local.get(id)||{...g.nodes[id]};x[ch.target.path]=v;local.set(id,x)}}
